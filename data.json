@@ -3243,7 +3243,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-11-29T14:00:11.676527+00:00",
+    "lightPortSyncUpdatedAt": "2026-11-29T14:30:11.256000+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3261,7 +3261,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "KRITI SAILOR",
+        "imo": "9335135",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3299,7 +3306,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-11-29T14:01:26.989820+00:00"
   },
-  "anchorageUpdatedAt": "2026-11-29T14:00:11.676527+00:00",
+  "anchorageUpdatedAt": "2026-11-29T14:30:11.256000+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3544,7 +3551,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-11-29T14:00:11.676527+00:00",
+  "mapUpdatedAt": "2026-11-29T14:30:11.256000+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
