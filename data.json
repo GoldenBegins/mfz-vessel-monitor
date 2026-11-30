@@ -3215,9 +3215,24 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-11-30T04:00:12.090959+00:00",
+    "lightPortSyncUpdatedAt": "2026-11-30T04:30:10.053525+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [],
+    "potentialDepartures": [
+      {
+        "name": "KRITI SAILOR",
+        "imo": "9335135",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "PRINCESS AMNEH",
+        "imo": "9340269",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      }
+    ],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3256,7 +3271,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-11-30T04:01:25.453663+00:00"
   },
-  "anchorageUpdatedAt": "2026-11-30T04:00:12.090959+00:00",
+  "anchorageUpdatedAt": "2026-11-30T04:30:10.053525+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3486,7 +3501,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-11-30T04:00:12.090959+00:00",
+  "mapUpdatedAt": "2026-11-30T04:30:10.053525+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
