@@ -3408,7 +3408,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-01T20:00:11.837243+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-01T20:30:11.402998+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3420,6 +3420,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "MERNA 1",
+        "imo": "8716954",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "KUBROSLI_Y",
         "imo": "8000836",
@@ -3464,7 +3470,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-01T20:01:28.274318+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-01T20:00:11.837243+00:00",
+  "anchorageUpdatedAt": "2026-12-01T20:30:11.402998+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3769,7 +3775,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-01T20:00:11.837243+00:00",
+  "mapUpdatedAt": "2026-12-01T20:30:11.402998+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
