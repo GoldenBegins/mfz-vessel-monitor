@@ -3378,7 +3378,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-02T06:30:11.791844+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-02T07:00:13.725225+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3427,7 +3427,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-02T06:31:30.727389+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-02T06:30:11.791844+00:00",
+  "anchorageUpdatedAt": "2026-12-02T07:00:13.725225+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3702,7 +3702,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-02T06:30:11.791844+00:00",
+  "mapUpdatedAt": "2026-12-02T07:00:13.725225+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
