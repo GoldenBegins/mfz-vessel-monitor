@@ -3399,9 +3399,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-02T16:40:10.683772+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-02T17:00:10.828240+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "LUCIEN G A",
+        "imo": "9242297",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
@@ -3410,14 +3417,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "LUCIEN G A",
-        "imo": "9242297",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3455,7 +3455,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-02T16:31:31.068475+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-02T16:40:10.683772+00:00",
+  "anchorageUpdatedAt": "2026-12-02T17:00:10.828240+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3764,7 +3764,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-02T16:40:10.683772+00:00",
+  "mapUpdatedAt": "2026-12-02T17:00:10.828240+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
