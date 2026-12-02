@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02 14:05:23",
+  "updatedAt": "2026-12-02 22:04:34",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 3,
-    "benghaziCalls": 4,
+    "misurataCalls": 6,
+    "benghaziCalls": 5,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 0,
+    "estimatedCalls": 1,
     "unestimatedCalls": 4,
-    "coverage": 0.0,
+    "coverage": 20.0,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 104678,
+    "estimatedTEU": 1062,
     "estimatedGeneralCargoTons": 391300,
-    "historicalHighMediumCalls": 0,
+    "historicalHighMediumCalls": 1,
     "fallbackLowCalls": 0
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 3,
-      "benghaziCalls": 4,
+      "misurataCalls": 6,
+      "benghaziCalls": 5,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 104678,
+      "estimatedTEU": 1062,
       "estimatedGeneralCargoTons": 391300,
-      "coverage": 0.0
+      "coverage": 20.0
     }
   ],
   "estimates": [
-    {
-      "vessel": "DIONYSSIS A",
-      "imo": "9356660",
-      "type": "Container ship",
-      "estimate": "594 TEU",
-      "confidence": "Medium",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "MEDKON LUNA",
       "imo": "9341976",
@@ -293,6 +285,14 @@
       "estimate": "4,199 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "PACIFIC DALIAN",
+      "imo": "9339090",
+      "type": "Container",
+      "estimate": "1,062 TEU",
+      "confidence": "High",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
