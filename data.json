@@ -3397,16 +3397,9 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-02T11:00:08.766710+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-02T11:30:11.248582+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
-      {
-        "name": "MALAK M",
-        "imo": "9216353",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
@@ -3415,14 +3408,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "ARDMORE ENTERPRISE",
-        "imo": "9654555",
-        "port": "Benghazi",
-        "decision": "ANCHORAGE"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3460,7 +3446,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-02T11:01:35.835557+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-02T11:00:08.766710+00:00",
+  "anchorageUpdatedAt": "2026-12-02T11:30:11.248582+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3754,7 +3740,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-02T11:00:08.766710+00:00",
+  "mapUpdatedAt": "2026-12-02T11:30:11.248582+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
