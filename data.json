@@ -3365,25 +3365,17 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-02T23:00:09.837717+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-02T23:30:09.378015+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
+    "potentialDepartures": [],
+    "portStateReview": [
       {
-        "name": "LUCIEN G A",
-        "imo": "9242297",
+        "name": "TALEEN",
+        "imo": "9565120",
         "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "JAOHAR RANIM",
-        "imo": "9136876",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
+        "decision": "NEAR_PORT"
       }
     ],
-    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3421,7 +3413,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-02T23:01:30.195715+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-02T23:00:09.837717+00:00",
+  "anchorageUpdatedAt": "2026-12-02T23:30:09.378015+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3696,7 +3688,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-02T23:00:09.837717+00:00",
+  "mapUpdatedAt": "2026-12-02T23:30:09.378015+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
