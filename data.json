@@ -3393,9 +3393,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-03T18:30:08.504139+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-03T19:00:10.532931+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "MALAK M",
+        "imo": "9216353",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "TALEEN",
         "imo": "9565120",
@@ -3463,7 +3470,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-03T18:31:28.115672+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-03T18:30:08.504139+00:00",
+  "anchorageUpdatedAt": "2026-12-03T19:00:10.532931+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3753,7 +3760,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-03T18:30:08.504139+00:00",
+  "mapUpdatedAt": "2026-12-03T19:00:10.532931+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
