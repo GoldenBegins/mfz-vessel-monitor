@@ -3421,24 +3421,9 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-04T23:00:13.296495+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-04T23:30:12.969199+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "TALEEN",
-        "imo": "9565120",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MEDKON NLS",
-        "imo": "9390812",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
+    "potentialDepartures": [],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3477,7 +3462,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-04T23:01:37.140908+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-04T23:00:13.296495+00:00",
+  "anchorageUpdatedAt": "2026-12-04T23:30:12.969199+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3782,7 +3767,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-04T23:00:13.296495+00:00",
+  "mapUpdatedAt": "2026-12-04T23:30:12.969199+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
