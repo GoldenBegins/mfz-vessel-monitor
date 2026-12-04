@@ -3434,7 +3434,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-04T09:00:13.075682+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-04T09:30:11.366633+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3447,6 +3447,13 @@
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "GUO LIANG HAI",
+        "imo": "1112862",
         "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3490,7 +3497,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-04T09:01:44.246564+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-04T09:00:13.075682+00:00",
+  "anchorageUpdatedAt": "2026-12-04T09:30:11.366633+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3795,7 +3802,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-04T09:00:13.075682+00:00",
+  "mapUpdatedAt": "2026-12-04T09:30:11.366633+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
