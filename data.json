@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04 06:04:15",
+  "updatedAt": "2026-12-04 14:04:26",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 11,
-    "benghaziCalls": 5,
+    "misurataCalls": 13,
+    "benghaziCalls": 7,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 1,
-    "unestimatedCalls": 4,
-    "coverage": 20.0,
+    "estimatedCalls": 2,
+    "unestimatedCalls": 5,
+    "coverage": 28.6,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 1062,
+    "estimatedTEU": 2441,
     "estimatedGeneralCargoTons": 391300,
-    "historicalHighMediumCalls": 1,
+    "historicalHighMediumCalls": 2,
     "fallbackLowCalls": 0
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 11,
-      "benghaziCalls": 5,
+      "misurataCalls": 13,
+      "benghaziCalls": 7,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 1062,
+      "estimatedTEU": 2441,
       "estimatedGeneralCargoTons": 391300,
-      "coverage": 20.0
+      "coverage": 28.6
     }
   ],
   "estimates": [
-    {
-      "vessel": "MEDKON LUNA",
-      "imo": "9341976",
-      "type": "Container",
-      "estimate": "996 TEU",
-      "confidence": "Low",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "MONIF",
       "imo": "9008146",
@@ -291,6 +283,14 @@
       "imo": "9339090",
       "type": "Container",
       "estimate": "1,062 TEU",
+      "confidence": "High",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "PARPALI",
+      "imo": "9134701",
+      "type": "Container",
+      "estimate": "1,379 TEU",
       "confidence": "High",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
