@@ -3427,7 +3427,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-04T20:30:11.885126+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-04T21:00:11.898051+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3459,7 +3459,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "ANKA DREAM",
+        "imo": "9195470",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3497,7 +3504,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-04T20:31:37.698701+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-04T20:30:11.885126+00:00",
+  "anchorageUpdatedAt": "2026-12-04T21:00:11.898051+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3821,7 +3828,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-04T20:30:11.885126+00:00",
+  "mapUpdatedAt": "2026-12-04T21:00:11.898051+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
