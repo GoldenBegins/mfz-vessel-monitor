@@ -3412,9 +3412,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-05T19:30:09.414560+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-05T19:40:11.046807+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "FEI PU",
+        "imo": "9650470",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "PARPALI",
         "imo": "9134701",
@@ -3438,12 +3445,6 @@
       }
     ],
     "portStateReview": [
-      {
-        "name": "FEI PU",
-        "imo": "9650470",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
       {
         "name": "OCEAN LEGEND A",
         "imo": "9083225",
@@ -3494,7 +3495,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-05T19:31:29.063737+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-05T19:30:09.414560+00:00",
+  "anchorageUpdatedAt": "2026-12-05T19:40:11.046807+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3803,7 +3804,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-05T19:30:09.414560+00:00",
+  "mapUpdatedAt": "2026-12-05T19:40:11.046807+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
