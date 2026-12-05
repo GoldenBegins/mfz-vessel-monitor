@@ -3446,7 +3446,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-05T16:00:15.022561+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-05T16:30:13.935287+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3458,6 +3458,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "OCEAN LEGEND A",
+        "imo": "9083225",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "ANKA DREAM",
         "imo": "9195470",
@@ -3508,7 +3514,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-05T16:01:35.889418+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-05T16:00:15.022561+00:00",
+  "anchorageUpdatedAt": "2026-12-05T16:30:13.935287+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3851,7 +3857,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-05T16:00:15.022561+00:00",
+  "mapUpdatedAt": "2026-12-05T16:30:13.935287+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
