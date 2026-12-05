@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04 22:04:32",
+  "updatedAt": "2026-12-05 06:04:37",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 14,
-    "benghaziCalls": 7,
+    "misurataCalls": 15,
+    "benghaziCalls": 8,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 2,
+    "estimatedCalls": 3,
     "unestimatedCalls": 5,
-    "coverage": 28.6,
+    "coverage": 37.5,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 2441,
-    "estimatedGeneralCargoTons": 391300,
+    "estimatedGeneralCargoTons": 3440,
     "historicalHighMediumCalls": 2,
-    "fallbackLowCalls": 0
+    "fallbackLowCalls": 1
   },
   "comparison": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 14,
-      "benghaziCalls": 7,
+      "misurataCalls": 15,
+      "benghaziCalls": 8,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 2441,
-      "estimatedGeneralCargoTons": 391300,
-      "coverage": 28.6
+      "estimatedGeneralCargoTons": 3440,
+      "coverage": 37.5
     }
   ],
   "estimates": [
-    {
-      "vessel": "MONIF",
-      "imo": "9008146",
-      "type": "General Cargo",
-      "estimate": "5,019 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "ELBELLA",
       "imo": "9312640",
@@ -285,6 +277,14 @@
       "estimate": "1,062 TEU",
       "confidence": "High",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "ANKA DREAM",
+      "imo": "9195470",
+      "type": "General Cargo",
+      "estimate": "3,440 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
     },
     {
       "vessel": "PARPALI",
