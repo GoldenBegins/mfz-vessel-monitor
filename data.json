@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05 14:07:32",
+  "updatedAt": "2026-12-05 22:06:59",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 15,
-    "benghaziCalls": 8,
+    "misurataCalls": 16,
+    "benghaziCalls": 11,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,12 +11,12 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 3,
-    "unestimatedCalls": 5,
-    "coverage": 37.5,
+    "estimatedCalls": 4,
+    "unestimatedCalls": 7,
+    "coverage": 36.4,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 2441,
+    "estimatedTEU": 3556,
     "estimatedGeneralCargoTons": 3440,
     "historicalHighMediumCalls": 2,
     "fallbackLowCalls": 1
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 15,
-      "benghaziCalls": 8,
+      "misurataCalls": 16,
+      "benghaziCalls": 11,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 2441,
+      "estimatedTEU": 3556,
       "estimatedGeneralCargoTons": 3440,
-      "coverage": 37.5
+      "coverage": 36.4
     }
   ],
   "estimates": [
-    {
-      "vessel": "ELBELLA",
-      "imo": "9312640",
-      "type": "Container",
-      "estimate": "1,992 TEU",
-      "confidence": "Low",
-      "method": "Fallback - TEU capacity × verified MFZ handling ratio [Live/Master call capacity]"
-    },
     {
       "vessel": "MSC AMIHAN F",
       "imo": "9449687",
@@ -293,13 +285,21 @@
       "estimate": "1,379 TEU",
       "confidence": "High",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "LUCIEN G A",
+      "imo": "9242297",
+      "type": "Container ship",
+      "estimate": "1,115 TEU",
+      "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
   "quality": [
     {
       "title": "High-priority data-quality checks",
-      "detail": "10 internal high-priority checks are recorded."
+      "detail": "233 internal high-priority checks are recorded."
     }
   ],
   "expectedArrivals": [
