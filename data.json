@@ -3431,9 +3431,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-05T17:00:13.217191+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-05T17:30:12.822913+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "PARPALI",
+        "imo": "9134701",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
@@ -3447,7 +3454,7 @@
         "name": "OCEAN LEGEND A",
         "imo": "9083225",
         "port": "Benghazi",
-        "decision": "NEAR_PORT"
+        "decision": "ANCHORAGE"
       },
       {
         "name": "ANKA DREAM",
@@ -3499,7 +3506,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-05T17:01:33.669857+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-05T17:00:13.217191+00:00",
+  "anchorageUpdatedAt": "2026-12-05T17:30:12.822913+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3827,7 +3834,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-05T17:00:13.217191+00:00",
+  "mapUpdatedAt": "2026-12-05T17:30:12.822913+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
