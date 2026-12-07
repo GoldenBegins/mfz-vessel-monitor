@@ -3472,9 +3472,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T17:30:13.817482+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T18:00:12.024737+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "GUO LIANG HAI",
+        "imo": "1112862",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "LUCIEN G A",
         "imo": "9242297",
@@ -3492,9 +3499,9 @@
     ],
     "portStateReview": [
       {
-        "name": "GUO LIANG HAI",
-        "imo": "1112862",
-        "port": "Misurata",
+        "name": "MEDKON LUNA",
+        "imo": "9341976",
+        "port": "Benghazi",
         "decision": "NEAR_PORT"
       }
     ],
@@ -3535,7 +3542,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T17:31:35.193576+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T17:30:13.817482+00:00",
+  "anchorageUpdatedAt": "2026-12-07T18:00:12.024737+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3878,7 +3885,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T17:30:13.817482+00:00",
+  "mapUpdatedAt": "2026-12-07T18:00:12.024737+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
