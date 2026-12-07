@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07 06:04:22",
+  "updatedAt": "2026-12-07 14:05:39",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 19,
-    "benghaziCalls": 13,
+    "misurataCalls": 21,
+    "benghaziCalls": 15,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 5,
-    "unestimatedCalls": 8,
-    "coverage": 38.5,
+    "estimatedCalls": 6,
+    "unestimatedCalls": 9,
+    "coverage": 40.0,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 4552,
+    "estimatedTEU": 6480,
     "estimatedGeneralCargoTons": 3440,
-    "historicalHighMediumCalls": 2,
+    "historicalHighMediumCalls": 3,
     "fallbackLowCalls": 1
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 19,
-      "benghaziCalls": 13,
+      "misurataCalls": 21,
+      "benghaziCalls": 15,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 4552,
+      "estimatedTEU": 6480,
       "estimatedGeneralCargoTons": 3440,
-      "coverage": 38.5
+      "coverage": 40.0
     }
   ],
   "estimates": [
-    {
-      "vessel": "BISHARA",
-      "imo": "8207410",
-      "type": "General Cargo",
-      "estimate": "2,423 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "JELENA",
       "imo": "9519042",
@@ -292,6 +284,14 @@
       "type": "Container",
       "estimate": "996 TEU",
       "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "MEDKON ANKA",
+      "imo": "9366469",
+      "type": "Container",
+      "estimate": "1,928 TEU",
+      "confidence": "Medium",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
