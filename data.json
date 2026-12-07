@@ -3440,48 +3440,13 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T22:30:12.793958+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T22:40:12.293182+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "GUO LIANG HAI",
         "imo": "1112862",
         "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "BUNDU",
-        "imo": "9273014",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "ANTARES",
-        "imo": "9723019",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "LUCIEN G A",
-        "imo": "9242297",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MEDKON LUNA",
-        "imo": "9341976",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "PRINCESS AMNEH",
-        "imo": "9340269",
-        "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
       }
@@ -3524,7 +3489,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T22:31:39.245357+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T22:30:12.793958+00:00",
+  "anchorageUpdatedAt": "2026-12-07T22:40:12.293182+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3848,7 +3813,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T22:30:12.793958+00:00",
+  "mapUpdatedAt": "2026-12-07T22:40:12.293182+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
