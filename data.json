@@ -3440,7 +3440,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T21:30:09.393305+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T22:00:18.696184+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3453,6 +3453,13 @@
       {
         "name": "BUNDU",
         "imo": "9273014",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "ANTARES",
+        "imo": "9723019",
         "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3517,7 +3524,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T21:31:35.115680+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T21:30:09.393305+00:00",
+  "anchorageUpdatedAt": "2026-12-07T22:00:18.696184+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3841,7 +3848,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T21:30:09.393305+00:00",
+  "mapUpdatedAt": "2026-12-07T22:00:18.696184+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
