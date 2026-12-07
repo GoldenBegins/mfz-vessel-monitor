@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06 14:07:28",
+  "updatedAt": "2026-12-07 06:04:22",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 16,
-    "benghaziCalls": 12,
+    "misurataCalls": 19,
+    "benghaziCalls": 13,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,12 +11,12 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 4,
+    "estimatedCalls": 5,
     "unestimatedCalls": 8,
-    "coverage": 33.3,
+    "coverage": 38.5,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 3556,
+    "estimatedTEU": 4552,
     "estimatedGeneralCargoTons": 3440,
     "historicalHighMediumCalls": 2,
     "fallbackLowCalls": 1
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 16,
-      "benghaziCalls": 12,
+      "misurataCalls": 19,
+      "benghaziCalls": 13,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 3556,
+      "estimatedTEU": 4552,
       "estimatedGeneralCargoTons": 3440,
-      "coverage": 33.3
+      "coverage": 38.5
     }
   ],
   "estimates": [
-    {
-      "vessel": "MSC AMIHAN F",
-      "imo": "9449687",
-      "type": "Container ship",
-      "estimate": "1,192 TEU",
-      "confidence": "Medium",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "BISHARA",
       "imo": "8207410",
@@ -293,13 +285,21 @@
       "estimate": "1,115 TEU",
       "confidence": "Low",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "MEDKON LUNA",
+      "imo": "9341976",
+      "type": "Container",
+      "estimate": "996 TEU",
+      "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
   "quality": [
     {
       "title": "High-priority data-quality checks",
-      "detail": "10 internal high-priority checks are recorded."
+      "detail": "233 internal high-priority checks are recorded."
     }
   ],
   "expectedArrivals": [
