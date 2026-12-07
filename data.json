@@ -3462,31 +3462,9 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T02:30:10.208161+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T03:00:11.219544+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "REMAH",
-        "imo": "9947720",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "HISTRIA PRINCE",
-        "imo": "9436666",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MSC KATALIN II",
-        "imo": "9232656",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
+    "potentialDepartures": [],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3525,7 +3503,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T02:31:33.810853+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T02:30:10.208161+00:00",
+  "anchorageUpdatedAt": "2026-12-07T03:00:11.219544+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3845,7 +3823,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T02:30:10.208161+00:00",
+  "mapUpdatedAt": "2026-12-07T03:00:11.219544+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
