@@ -1,17 +1,17 @@
 {
   "version": "VESSEL_INTELLIGENCE_V1",
-  "updatedAt": "2026-12-06T20:10:19Z",
+  "updatedAt": "2026-12-07T04:10:17Z",
   "summary": {
-    "vessels": 343,
+    "vessels": 345,
     "dwtKnown": 259,
-    "dwtCoveragePct": 75.5,
+    "dwtCoveragePct": 75.1,
     "containerVessels": 38,
     "containerTeuKnown": 26,
     "containerTeuCoveragePct": 68.4,
     "flexportExactImoProfiles": 0,
     "shipnextCachedProfiles": 0,
     "shipnextCacheFilesScanned": 24,
-    "etaAccuracyRecords": 154,
+    "etaAccuracyRecords": 155,
     "agencyVessels": 57,
     "libyaAgents": 33
   },
@@ -254,11 +254,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 7,
       "Total Calls": 7,
-      "Avg Port Stay Proxy Days": 13.29,
+      "Avg Port Stay Proxy Days": 13.43,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -338,11 +338,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 2,
       "Total Calls": 2,
-      "Avg Port Stay Proxy Days": 41.5,
+      "Avg Port Stay Proxy Days": 42.0,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -674,11 +674,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 1,
       "Total Calls": 2,
-      "Avg Port Stay Proxy Days": 3.0,
+      "Avg Port Stay Proxy Days": 3.5,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -800,11 +800,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 19.0,
+      "Avg Port Stay Proxy Days": 20.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -5141,6 +5141,48 @@
       "Agency Records Count": 0
     },
     {
+      "IMO": "9205885",
+      "MMSI": "",
+      "Vessel": "",
+      "Vessel Type": "",
+      "Flag": "",
+      "DWT": null,
+      "DWT Confidence": "",
+      "DWT Source": "",
+      "TEU Capacity": null,
+      "TEU Confidence": "",
+      "TEU Source": "",
+      "GT": null,
+      "NT": null,
+      "Built": "",
+      "Length (m)": null,
+      "Current Draught (m)": null,
+      "Design Draught (m)": null,
+      "Carrier": "",
+      "Service": "",
+      "Voyage": "",
+      "Position": "",
+      "Destination": "",
+      "ETA": "",
+      "External Updated On": "",
+      "Misurata Calls": 0,
+      "Benghazi Calls": 0,
+      "Total Calls": 0,
+      "Avg Port Stay Proxy Days": "",
+      "Anchorage Episodes": 1,
+      "Avg Anchorage Hours": 0.0,
+      "Last Observed Port": "",
+      "Last Observed On": "",
+      "Sources": "",
+      "Last Known Libya Agent": "",
+      "Last Agent Port": "",
+      "Last Agent Stage": "",
+      "Last Agent Arrival": "",
+      "Last Agent Departure": "",
+      "Last Agent Verified On": "",
+      "Agency Records Count": 0
+    },
+    {
       "IMO": "9206140",
       "MMSI": "370751000",
       "Vessel": "ISKENDERUN-M",
@@ -5336,11 +5378,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 4.0,
+      "Avg Port Stay Proxy Days": 5.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -5840,11 +5882,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 5.0,
+      "Avg Port Stay Proxy Days": 6.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -6134,11 +6176,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 1,
       "Total Calls": 2,
-      "Avg Port Stay Proxy Days": 2.0,
+      "Avg Port Stay Proxy Days": 2.5,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -6512,11 +6554,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 1.0,
+      "Avg Port Stay Proxy Days": 2.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -6554,11 +6596,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 6.0,
+      "Avg Port Stay Proxy Days": 7.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -6638,11 +6680,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 2.0,
+      "Avg Port Stay Proxy Days": 3.0,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -8276,11 +8318,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 19.0,
+      "Avg Port Stay Proxy Days": 20.0,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -8318,11 +8360,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 3,
       "Total Calls": 3,
-      "Avg Port Stay Proxy Days": 1.67,
+      "Avg Port Stay Proxy Days": 2.0,
       "Anchorage Episodes": 3,
       "Avg Anchorage Hours": 14.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -9368,11 +9410,11 @@
       "Misurata Calls": 8,
       "Benghazi Calls": 7,
       "Total Calls": 15,
-      "Avg Port Stay Proxy Days": 2.33,
+      "Avg Port Stay Proxy Days": 2.4,
       "Anchorage Episodes": 7,
       "Avg Anchorage Hours": 9.42,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "أعالي المتوسط",
       "Last Agent Port": "Misurata",
@@ -9746,11 +9788,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 3.0,
+      "Avg Port Stay Proxy Days": 4.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -10014,6 +10056,48 @@
     },
     {
       "IMO": "9400875",
+      "MMSI": "",
+      "Vessel": "",
+      "Vessel Type": "",
+      "Flag": "",
+      "DWT": null,
+      "DWT Confidence": "",
+      "DWT Source": "",
+      "TEU Capacity": null,
+      "TEU Confidence": "",
+      "TEU Source": "",
+      "GT": null,
+      "NT": null,
+      "Built": "",
+      "Length (m)": null,
+      "Current Draught (m)": null,
+      "Design Draught (m)": null,
+      "Carrier": "",
+      "Service": "",
+      "Voyage": "",
+      "Position": "",
+      "Destination": "",
+      "ETA": "",
+      "External Updated On": "",
+      "Misurata Calls": 0,
+      "Benghazi Calls": 0,
+      "Total Calls": 0,
+      "Avg Port Stay Proxy Days": "",
+      "Anchorage Episodes": 1,
+      "Avg Anchorage Hours": 0.0,
+      "Last Observed Port": "",
+      "Last Observed On": "",
+      "Sources": "",
+      "Last Known Libya Agent": "",
+      "Last Agent Port": "",
+      "Last Agent Stage": "",
+      "Last Agent Arrival": "",
+      "Last Agent Departure": "",
+      "Last Agent Verified On": "",
+      "Agency Records Count": 0
+    },
+    {
+      "IMO": "9400942",
       "MMSI": "",
       "Vessel": "",
       "Vessel Type": "",
@@ -11090,11 +11174,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 9.0,
+      "Avg Port Stay Proxy Days": 10.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -11342,11 +11426,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 2.0,
+      "Avg Port Stay Proxy Days": 3.0,
       "Anchorage Episodes": 2,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -12392,11 +12476,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 2,
       "Total Calls": 2,
-      "Avg Port Stay Proxy Days": 56.5,
+      "Avg Port Stay Proxy Days": 57.0,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -12770,11 +12854,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 1.0,
+      "Avg Port Stay Proxy Days": 2.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -13022,11 +13106,11 @@
       "Misurata Calls": 1,
       "Benghazi Calls": 0,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 4.0,
+      "Avg Port Stay Proxy Days": 5.0,
       "Anchorage Episodes": 1,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -13442,11 +13526,11 @@
       "Misurata Calls": 0,
       "Benghazi Calls": 1,
       "Total Calls": 1,
-      "Avg Port Stay Proxy Days": 2.0,
+      "Avg Port Stay Proxy Days": 3.0,
       "Anchorage Episodes": 2,
       "Avg Anchorage Hours": 0.0,
       "Last Observed Port": "Benghazi",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -14366,11 +14450,11 @@
       "Misurata Calls": 3,
       "Benghazi Calls": 0,
       "Total Calls": 3,
-      "Avg Port Stay Proxy Days": 37.33,
+      "Avg Port Stay Proxy Days": 37.67,
       "Anchorage Episodes": 0,
       "Avg Anchorage Hours": "",
       "Last Observed Port": "Misurata",
-      "Last Observed On": "2026-12-06T00:00:00Z",
+      "Last Observed On": "2026-12-07T00:00:00Z",
       "Sources": "Vessel Master",
       "Last Known Libya Agent": "",
       "Last Agent Port": "",
@@ -14433,7 +14517,7 @@
       "ETA Error Hours": -732.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14444,7 +14528,7 @@
       "ETA Error Hours": -660.05,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14455,7 +14539,7 @@
       "ETA Error Hours": -1881.35,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14466,7 +14550,7 @@
       "ETA Error Hours": -2496.83,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14477,7 +14561,7 @@
       "ETA Error Hours": 125.05,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14488,7 +14572,7 @@
       "ETA Error Hours": 1.32,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14499,7 +14583,7 @@
       "ETA Error Hours": 41.57,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14510,7 +14594,7 @@
       "ETA Error Hours": -1978.05,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14521,7 +14605,7 @@
       "ETA Error Hours": -2149.32,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14532,7 +14616,7 @@
       "ETA Error Hours": 376.38,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14543,7 +14627,7 @@
       "ETA Error Hours": -13.27,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14554,7 +14638,7 @@
       "ETA Error Hours": 202.18,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14565,7 +14649,7 @@
       "ETA Error Hours": -217.35,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14576,7 +14660,7 @@
       "ETA Error Hours": -12.67,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14587,7 +14671,7 @@
       "ETA Error Hours": -2389.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14598,7 +14682,7 @@
       "ETA Error Hours": 2.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14609,7 +14693,7 @@
       "ETA Error Hours": 102.42,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14620,7 +14704,7 @@
       "ETA Error Hours": -2036.4,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14631,7 +14715,7 @@
       "ETA Error Hours": -452.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14642,7 +14726,7 @@
       "ETA Error Hours": -2331.55,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14653,7 +14737,7 @@
       "ETA Error Hours": 16.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14664,7 +14748,7 @@
       "ETA Error Hours": 45.2,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14675,7 +14759,7 @@
       "ETA Error Hours": -1373.58,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14686,7 +14770,7 @@
       "ETA Error Hours": -186.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14697,7 +14781,7 @@
       "ETA Error Hours": -6.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14708,7 +14792,7 @@
       "ETA Error Hours": 364.3,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14719,7 +14803,7 @@
       "ETA Error Hours": -20.1,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14730,7 +14814,7 @@
       "ETA Error Hours": -879.12,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14741,7 +14825,7 @@
       "ETA Error Hours": -591.3,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14752,7 +14836,7 @@
       "ETA Error Hours": 46.37,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14763,7 +14847,7 @@
       "ETA Error Hours": -209.2,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14774,7 +14858,7 @@
       "ETA Error Hours": -639.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14785,7 +14869,7 @@
       "ETA Error Hours": 18.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14796,7 +14880,7 @@
       "ETA Error Hours": -894.88,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14807,7 +14891,7 @@
       "ETA Error Hours": 21.73,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14818,7 +14902,7 @@
       "ETA Error Hours": -12.6,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14829,7 +14913,7 @@
       "ETA Error Hours": 6.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14840,7 +14924,7 @@
       "ETA Error Hours": -2372.53,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14851,7 +14935,7 @@
       "ETA Error Hours": -522.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14862,7 +14946,7 @@
       "ETA Error Hours": -638.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14873,7 +14957,7 @@
       "ETA Error Hours": -2211.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14884,7 +14968,7 @@
       "ETA Error Hours": -2397.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14895,7 +14979,7 @@
       "ETA Error Hours": 3.52,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14906,7 +14990,7 @@
       "ETA Error Hours": -852.18,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14917,7 +15001,7 @@
       "ETA Error Hours": -20.15,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14928,7 +15012,7 @@
       "ETA Error Hours": -2124.92,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14939,7 +15023,7 @@
       "ETA Error Hours": -8.1,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14950,7 +15034,7 @@
       "ETA Error Hours": 89.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14961,7 +15045,7 @@
       "ETA Error Hours": 154.48,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14972,7 +15056,7 @@
       "ETA Error Hours": -9.37,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14983,7 +15067,7 @@
       "ETA Error Hours": 74.65,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -14994,7 +15078,7 @@
       "ETA Error Hours": -13.75,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -15005,7 +15089,7 @@
       "ETA Error Hours": -13.6,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Benghazi",
@@ -15016,7 +15100,7 @@
       "ETA Error Hours": -1118.35,
       "Source": "https://www.myshiptracking.com/estimate?pid=3184",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15027,7 +15111,7 @@
       "ETA Error Hours": -2.97,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15038,7 +15122,7 @@
       "ETA Error Hours": -10.17,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15049,7 +15133,7 @@
       "ETA Error Hours": 19.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15060,7 +15144,7 @@
       "ETA Error Hours": -2260.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15071,7 +15155,7 @@
       "ETA Error Hours": -1272.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15082,7 +15166,7 @@
       "ETA Error Hours": -647.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15093,7 +15177,7 @@
       "ETA Error Hours": 81.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15104,7 +15188,7 @@
       "ETA Error Hours": -1922.88,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15115,7 +15199,7 @@
       "ETA Error Hours": -1458.82,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15126,7 +15210,7 @@
       "ETA Error Hours": -1789.25,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15137,7 +15221,7 @@
       "ETA Error Hours": -287.87,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15148,7 +15232,7 @@
       "ETA Error Hours": -578.18,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15159,7 +15243,7 @@
       "ETA Error Hours": -1844.28,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15170,7 +15254,7 @@
       "ETA Error Hours": -7.8,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15181,7 +15265,7 @@
       "ETA Error Hours": 62.8,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15192,7 +15276,7 @@
       "ETA Error Hours": 42.13,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15203,7 +15287,7 @@
       "ETA Error Hours": -17.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15214,7 +15298,7 @@
       "ETA Error Hours": -7.48,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15225,18 +15309,18 @@
       "ETA Error Hours": -20.05,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
       "IMO": "9134701",
       "Vessel": "PARPALI",
-      "Expected ETA": "2026-12-09 0:01",
+      "Expected ETA": "2026-12-09 17:17",
       "Actual First Seen": "2026-08-17T00:00:00Z",
-      "ETA Error Hours": -2736.02,
+      "ETA Error Hours": -2753.28,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Planned / Expected",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15247,7 +15331,7 @@
       "ETA Error Hours": -2156.15,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15258,7 +15342,7 @@
       "ETA Error Hours": -1732.48,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15269,7 +15353,7 @@
       "ETA Error Hours": -1501.33,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15280,7 +15364,7 @@
       "ETA Error Hours": -428.28,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15291,7 +15375,7 @@
       "ETA Error Hours": -1133.5,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15302,7 +15386,7 @@
       "ETA Error Hours": -835.98,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15313,7 +15397,7 @@
       "ETA Error Hours": 137.0,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15324,18 +15408,18 @@
       "ETA Error Hours": -6.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
       "IMO": "9186405",
       "Vessel": "DEPE",
-      "Expected ETA": "2026-12-06 9:28",
+      "Expected ETA": "2026-12-08 4:31",
       "Actual First Seen": "2026-09-14T00:00:00Z",
-      "ETA Error Hours": -2001.47,
+      "ETA Error Hours": -2044.52,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
-      "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Status": "Planned / Expected",
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15346,18 +15430,18 @@
       "ETA Error Hours": -2502.63,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
       "IMO": "9188518",
       "Vessel": "ATRIA",
-      "Expected ETA": "2026-12-07 10:49",
+      "Expected ETA": "2026-12-07 11:03",
       "Actual First Seen": "2026-09-04T00:00:00Z",
-      "ETA Error Hours": -2266.82,
+      "ETA Error Hours": -2267.05,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Planned / Expected",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15368,7 +15452,7 @@
       "ETA Error Hours": -12.92,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15379,7 +15463,7 @@
       "ETA Error Hours": -635.02,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15390,7 +15474,7 @@
       "ETA Error Hours": -2133.3,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15401,7 +15485,7 @@
       "ETA Error Hours": -1303.67,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15412,7 +15496,7 @@
       "ETA Error Hours": -2649.12,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15423,7 +15507,7 @@
       "ETA Error Hours": -2246.93,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15434,7 +15518,7 @@
       "ETA Error Hours": 81.95,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15445,7 +15529,7 @@
       "ETA Error Hours": -20.12,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15456,7 +15540,7 @@
       "ETA Error Hours": -1976.83,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15467,7 +15551,7 @@
       "ETA Error Hours": -2.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15478,7 +15562,7 @@
       "ETA Error Hours": 32.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15489,7 +15573,7 @@
       "ETA Error Hours": -1423.9,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15500,7 +15584,7 @@
       "ETA Error Hours": -245.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15511,7 +15595,7 @@
       "ETA Error Hours": -1524.17,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15522,7 +15606,7 @@
       "ETA Error Hours": 10.6,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15533,7 +15617,7 @@
       "ETA Error Hours": -745.17,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15544,7 +15628,7 @@
       "ETA Error Hours": -412.55,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15555,7 +15639,7 @@
       "ETA Error Hours": -4.25,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15566,7 +15650,7 @@
       "ETA Error Hours": -6.28,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15577,7 +15661,7 @@
       "ETA Error Hours": -417.75,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15588,7 +15672,7 @@
       "ETA Error Hours": -1308.98,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:16Z"
     },
     {
       "Port": "Misurata",
@@ -15599,7 +15683,7 @@
       "ETA Error Hours": -612.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15610,7 +15694,7 @@
       "ETA Error Hours": -2363.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15621,7 +15705,7 @@
       "ETA Error Hours": -534.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15632,7 +15716,7 @@
       "ETA Error Hours": -1853.93,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15643,7 +15727,7 @@
       "ETA Error Hours": -12.87,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15654,7 +15738,7 @@
       "ETA Error Hours": -2380.18,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15665,7 +15749,7 @@
       "ETA Error Hours": -15.22,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15676,7 +15760,7 @@
       "ETA Error Hours": -1972.58,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15687,7 +15771,7 @@
       "ETA Error Hours": -8.4,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15698,7 +15782,7 @@
       "ETA Error Hours": -190.27,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15709,7 +15793,7 @@
       "ETA Error Hours": -2031.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15720,7 +15804,7 @@
       "ETA Error Hours": -7.38,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15731,7 +15815,7 @@
       "ETA Error Hours": -4.45,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15742,7 +15826,7 @@
       "ETA Error Hours": -1.2,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15753,7 +15837,7 @@
       "ETA Error Hours": 5.15,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15764,7 +15848,7 @@
       "ETA Error Hours": -1597.53,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15775,7 +15859,7 @@
       "ETA Error Hours": -12.65,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15786,7 +15870,7 @@
       "ETA Error Hours": -8.77,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15797,7 +15881,7 @@
       "ETA Error Hours": 8.53,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15808,18 +15892,18 @@
       "ETA Error Hours": -2524.27,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
       "IMO": "9388388",
       "Vessel": "LIBERTAS H",
-      "Expected ETA": "2026-12-08 3:36",
+      "Expected ETA": "2026-12-08 3:02",
       "Actual First Seen": "2026-08-30T00:00:00Z",
-      "ETA Error Hours": -2403.6,
+      "ETA Error Hours": -2403.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Planned / Expected",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15830,7 +15914,7 @@
       "ETA Error Hours": -1109.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15841,7 +15925,7 @@
       "ETA Error Hours": 11.65,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15852,7 +15936,7 @@
       "ETA Error Hours": -10.15,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15863,7 +15947,7 @@
       "ETA Error Hours": 0.55,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15874,7 +15958,7 @@
       "ETA Error Hours": -1206.6,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15885,7 +15969,18 @@
       "ETA Error Hours": -1737.0,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
+    },
+    {
+      "Port": "Misurata",
+      "IMO": "9449687",
+      "Vessel": "MSC AMIHAN F",
+      "Expected ETA": "2026-12-08 0:19",
+      "Actual First Seen": "2026-10-01T00:00:00Z",
+      "ETA Error Hours": -1632.32,
+      "Source": "https://www.myshiptracking.com/estimate?pid=3197",
+      "Status": "Planned / Expected",
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15896,7 +15991,7 @@
       "ETA Error Hours": -1447.02,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15907,7 +16002,7 @@
       "ETA Error Hours": 51.27,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15918,7 +16013,7 @@
       "ETA Error Hours": -20.47,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15929,18 +16024,18 @@
       "ETA Error Hours": 34.62,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
       "IMO": "9502817",
       "Vessel": "MERAIO",
-      "Expected ETA": "2026-12-11 23:50",
+      "Expected ETA": "2026-12-12 6:22",
       "Actual First Seen": "2026-10-21T00:00:00Z",
-      "ETA Error Hours": -1247.83,
+      "ETA Error Hours": -1254.37,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Planned / Expected",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15951,7 +16046,7 @@
       "ETA Error Hours": -1720.32,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15962,7 +16057,7 @@
       "ETA Error Hours": -1282.85,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Arrived / In Port",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15973,7 +16068,7 @@
       "ETA Error Hours": -12.07,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15984,7 +16079,7 @@
       "ETA Error Hours": 133.38,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -15995,7 +16090,7 @@
       "ETA Error Hours": -14.0,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16006,7 +16101,7 @@
       "ETA Error Hours": 19.25,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16017,7 +16112,7 @@
       "ETA Error Hours": 341.63,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16028,7 +16123,7 @@
       "ETA Error Hours": 12.17,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16039,7 +16134,7 @@
       "ETA Error Hours": -5.62,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16050,7 +16145,7 @@
       "ETA Error Hours": 65.03,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16061,7 +16156,7 @@
       "ETA Error Hours": -1.8,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16072,7 +16167,7 @@
       "ETA Error Hours": -11.77,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16083,7 +16178,7 @@
       "ETA Error Hours": -5.5,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16094,7 +16189,7 @@
       "ETA Error Hours": -2276.33,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16105,7 +16200,7 @@
       "ETA Error Hours": -2173.33,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     },
     {
       "Port": "Misurata",
@@ -16116,7 +16211,7 @@
       "ETA Error Hours": -1156.7,
       "Source": "https://www.myshiptracking.com/estimate?pid=3197",
       "Status": "Overdue / Not Confirmed",
-      "Calculated On": "2026-12-06T20:10:19Z"
+      "Calculated On": "2026-12-07T04:10:17Z"
     }
   ]
 }
