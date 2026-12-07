@@ -3444,7 +3444,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T18:30:13.247512+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T19:00:10.662173+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3462,6 +3462,13 @@
         "winner": "SHIPNEXT"
       },
       {
+        "name": "MEDKON LUNA",
+        "imo": "9341976",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
         "port": "Benghazi",
@@ -3473,12 +3480,6 @@
       {
         "name": "BUNDU",
         "imo": "9273014",
-        "port": "Benghazi",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "MEDKON LUNA",
-        "imo": "9341976",
         "port": "Benghazi",
         "decision": "NEAR_PORT"
       }
@@ -3520,7 +3521,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T18:31:35.092167+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T18:30:13.247512+00:00",
+  "anchorageUpdatedAt": "2026-12-07T19:00:10.662173+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3848,7 +3849,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T18:30:13.247512+00:00",
+  "mapUpdatedAt": "2026-12-07T19:00:10.662173+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
