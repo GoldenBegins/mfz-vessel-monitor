@@ -3449,9 +3449,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-07T12:30:12.714336+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-07T13:00:16.147962+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "LUCIEN G A",
+        "imo": "9242297",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
@@ -3460,14 +3467,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "MEDKON ANKA",
-        "imo": "9366469",
-        "port": "Benghazi",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3505,7 +3505,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-07T12:31:40.288395+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-07T12:30:12.714336+00:00",
+  "anchorageUpdatedAt": "2026-12-07T13:00:16.147962+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3825,7 +3825,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-07T12:30:12.714336+00:00",
+  "mapUpdatedAt": "2026-12-07T13:00:16.147962+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
