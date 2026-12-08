@@ -3564,7 +3564,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-08T08:00:12.575927+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-08T08:30:10.531129+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3575,14 +3575,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "MSC AMIHAN F",
-        "imo": "9449687",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3620,7 +3613,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-08T08:01:41.611465+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-08T08:00:12.575927+00:00",
+  "anchorageUpdatedAt": "2026-12-08T08:30:10.531129+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4042,7 +4035,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-08T08:00:12.575927+00:00",
+  "mapUpdatedAt": "2026-12-08T08:30:10.531129+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
