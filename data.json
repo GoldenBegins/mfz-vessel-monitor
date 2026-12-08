@@ -3513,12 +3513,19 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-08T12:00:12.510757+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-08T12:30:14.919163+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "",
         "imo": "9139646",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "SEAWAYS MYSTERY",
+        "imo": "9392808",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3531,14 +3538,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "SEAWAYS MYSTERY",
-        "imo": "9392808",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3576,7 +3576,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-08T12:01:46.996162+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-08T12:00:12.510757+00:00",
+  "anchorageUpdatedAt": "2026-12-08T12:30:14.919163+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3960,7 +3960,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-08T12:00:12.510757+00:00",
+  "mapUpdatedAt": "2026-12-08T12:30:14.919163+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
