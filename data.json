@@ -3414,12 +3414,19 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-08T00:30:09.508512+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-08T01:00:10.190288+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "GUO LIANG HAI",
         "imo": "1112862",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "BURHAN DIZMAN",
+        "imo": "9381809",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3463,7 +3470,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-08T00:31:29.234303+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-08T00:30:09.508512+00:00",
+  "anchorageUpdatedAt": "2026-12-08T01:00:10.190288+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3787,7 +3794,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-08T00:30:09.508512+00:00",
+  "mapUpdatedAt": "2026-12-08T01:00:10.190288+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
