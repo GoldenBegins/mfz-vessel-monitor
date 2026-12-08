@@ -3481,12 +3481,19 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-08T21:30:13.715577+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-08T22:00:13.910278+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "",
         "imo": "9139646",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "ALKHALIL",
+        "imo": "8807636",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3506,7 +3513,20 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "ELBELLA",
+        "imo": "9312640",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
+      {
+        "name": "MEDKON ANKA",
+        "imo": "9366469",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3544,7 +3564,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-08T21:31:40.632035+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-08T21:30:13.715577+00:00",
+  "anchorageUpdatedAt": "2026-12-08T22:00:13.910278+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3909,7 +3929,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-08T21:30:13.715577+00:00",
+  "mapUpdatedAt": "2026-12-08T22:00:13.910278+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
