@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09 14:04:49",
+  "updatedAt": "2026-12-09 22:07:02",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 29,
-    "benghaziCalls": 20,
+    "misurataCalls": 31,
+    "benghaziCalls": 21,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,12 +11,12 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 7,
+    "estimatedCalls": 8,
     "unestimatedCalls": 13,
-    "coverage": 35.0,
+    "coverage": 38.1,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 6480,
+    "estimatedTEU": 7483,
     "estimatedGeneralCargoTons": 9617,
     "historicalHighMediumCalls": 3,
     "fallbackLowCalls": 2
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 29,
-      "benghaziCalls": 20,
+      "misurataCalls": 31,
+      "benghaziCalls": 21,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 6480,
+      "estimatedTEU": 7483,
       "estimatedGeneralCargoTons": 9617,
-      "coverage": 35.0
+      "coverage": 38.1
     }
   ],
   "estimates": [
-    {
-      "vessel": "MEDKON ANKA",
-      "imo": "9366469",
-      "type": "Container",
-      "estimate": "1,928 TEU",
-      "confidence": "Medium",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "LIDER ATILLA",
       "imo": "8207410",
@@ -293,6 +285,14 @@
       "estimate": "6,177 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "MEDKON LIA",
+      "imo": "9139646",
+      "type": "Container",
+      "estimate": "1,003 TEU",
+      "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
