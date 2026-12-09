@@ -3461,10 +3461,17 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-09T00:00:09.897166+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-09T00:30:10.121441+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "ATTAHADDI 2",
+        "imo": "9108843",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3502,7 +3509,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-09T00:01:29.142275+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-09T00:00:09.897166+00:00",
+  "anchorageUpdatedAt": "2026-12-09T00:30:10.121441+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3860,7 +3867,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-09T00:00:09.897166+00:00",
+  "mapUpdatedAt": "2026-12-09T00:30:10.121441+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
