@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09 22:07:02",
+  "updatedAt": "2026-12-10 06:04:34",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 31,
-    "benghaziCalls": 21,
+    "misurataCalls": 32,
+    "benghaziCalls": 24,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 8,
-    "unestimatedCalls": 13,
-    "coverage": 38.1,
+    "estimatedCalls": 9,
+    "unestimatedCalls": 15,
+    "coverage": 37.5,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 7483,
+    "estimatedTEU": 9475,
     "estimatedGeneralCargoTons": 9617,
     "historicalHighMediumCalls": 3,
-    "fallbackLowCalls": 2
+    "fallbackLowCalls": 3
   },
   "comparison": [
     {
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 31,
-      "benghaziCalls": 21,
+      "misurataCalls": 32,
+      "benghaziCalls": 24,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 7483,
+      "estimatedTEU": 9475,
       "estimatedGeneralCargoTons": 9617,
-      "coverage": 38.1
+      "coverage": 37.5
     }
   ],
   "estimates": [
-    {
-      "vessel": "LIDER ATILLA",
-      "imo": "8207410",
-      "type": "General Cargo",
-      "estimate": "2,423 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "BUXLINK",
       "imo": "9235816",
@@ -285,6 +277,14 @@
       "estimate": "6,177 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "ELBELLA",
+      "imo": "9312640",
+      "type": "Container",
+      "estimate": "1,992 TEU",
+      "confidence": "Low",
+      "method": "Fallback - TEU capacity × verified MFZ handling ratio [Live/Master call capacity]"
     },
     {
       "vessel": "MEDKON LIA",
