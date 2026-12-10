@@ -3486,7 +3486,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-10T19:30:11.165018+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-10T19:40:14.341104+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3500,6 +3500,13 @@
         "name": "MSC AMIHAN F",
         "imo": "9449687",
         "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "ELBELLA",
+        "imo": "9312640",
+        "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
       },
@@ -3563,7 +3570,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-10T19:31:34.815385+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-10T19:30:11.165018+00:00",
+  "anchorageUpdatedAt": "2026-12-10T19:40:14.341104+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3985,7 +3992,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-10T19:30:11.165018+00:00",
+  "mapUpdatedAt": "2026-12-10T19:40:14.341104+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
