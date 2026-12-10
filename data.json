@@ -3450,7 +3450,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-10T12:00:13.808615+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-10T12:30:11.432068+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3476,6 +3476,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "MSC AMIHAN F",
+        "imo": "9449687",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "CHRISTOS XXIV",
         "imo": "7041625",
@@ -3520,7 +3526,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-10T12:01:40.919599+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-10T12:00:13.808615+00:00",
+  "anchorageUpdatedAt": "2026-12-10T12:30:11.432068+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3919,7 +3925,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-10T12:00:13.808615+00:00",
+  "mapUpdatedAt": "2026-12-10T12:30:11.432068+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
