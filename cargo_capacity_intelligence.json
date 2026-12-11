@@ -1,6 +1,6 @@
 {
   "version": "CARGO_CAPACITY_V5",
-  "updatedAt": "2026-12-11T04:10:28Z",
+  "updatedAt": "2026-12-11T12:10:30Z",
   "summary": {
     "dwtProfiles": 267,
     "fleetSampleN": 26,
@@ -10,7 +10,7 @@
     "commodityModelsUsable": 2,
     "exactVesselEstimates": 9,
     "commodityEstimates": 0,
-    "fleetRatioEstimates": 148,
+    "fleetRatioEstimates": 150,
     "unestimatedCalls": 10
   },
   "calibration": [
@@ -24,7 +24,7 @@
       "Min": 0.039,
       "Max": 1.1818,
       "Confidence": "High",
-      "Updated On": "2026-12-11T04:10:28Z"
+      "Updated On": "2026-12-11T12:10:30Z"
     },
     {
       "Level": "Commodity",
@@ -36,7 +36,7 @@
       "Min": 0.1173,
       "Max": 0.4996,
       "Confidence": "Insufficient",
-      "Updated On": "2026-12-11T04:10:28Z"
+      "Updated On": "2026-12-11T12:10:30Z"
     },
     {
       "Level": "Commodity",
@@ -48,7 +48,7 @@
       "Min": 0.039,
       "Max": 1.0026,
       "Confidence": "Medium",
-      "Updated On": "2026-12-11T04:10:28Z"
+      "Updated On": "2026-12-11T12:10:30Z"
     },
     {
       "Level": "Commodity",
@@ -60,7 +60,7 @@
       "Min": 0.2402,
       "Max": 1.0962,
       "Confidence": "Low",
-      "Updated On": "2026-12-11T04:10:28Z"
+      "Updated On": "2026-12-11T12:10:30Z"
     }
   ],
   "rows": [
@@ -1580,6 +1580,44 @@
       "Estimated Cargo Tons": 4183.38,
       "Low Estimate": 2158.79,
       "High Estimate": 6441.41,
+      "Confidence": "High",
+      "Source": "MFZ actual cargo + exact IMO DWT; n=26",
+      "Notes": "Planning proxy, not official handled tonnage."
+    },
+    {
+      "Port": "Benghazi",
+      "Call ID": "Benghazi|9519042|2026-12-11",
+      "IMO": "9519042",
+      "Vessel": "JELENA",
+      "Vessel Type": "General Cargo",
+      "DWT": 5700.0,
+      "Commodity Used": "",
+      "Method": "MFZ fleet Tons/DWT",
+      "Historical Visits": 0,
+      "Sample N": 26,
+      "Median Tons/DWT": 0.5419,
+      "Estimated Cargo Tons": 3088.77,
+      "Low Estimate": 1593.92,
+      "High Estimate": 4755.97,
+      "Confidence": "High",
+      "Source": "MFZ actual cargo + exact IMO DWT; n=26",
+      "Notes": "Planning proxy, not official handled tonnage."
+    },
+    {
+      "Port": "Benghazi",
+      "Call ID": "Benghazi|9008146|2026-12-11",
+      "IMO": "9008146",
+      "Vessel": "MONIF",
+      "Vessel Type": "General Cargo",
+      "DWT": 6273.0,
+      "Commodity Used": "",
+      "Method": "MFZ fleet Tons/DWT",
+      "Historical Visits": 0,
+      "Sample N": 26,
+      "Median Tons/DWT": 0.5419,
+      "Estimated Cargo Tons": 3399.27,
+      "Low Estimate": 1754.15,
+      "High Estimate": 5234.07,
       "Confidence": "High",
       "Source": "MFZ actual cargo + exact IMO DWT; n=26",
       "Notes": "Planning proxy, not official handled tonnage."
