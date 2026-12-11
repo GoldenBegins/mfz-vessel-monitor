@@ -3418,7 +3418,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-11T00:00:10.041260+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-11T00:30:13.613689+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3436,7 +3436,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "GOTHICA",
+        "imo": "7826867",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3474,7 +3481,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-11T00:01:34.365686+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-11T00:00:10.041260+00:00",
+  "anchorageUpdatedAt": "2026-12-11T00:30:13.613689+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3828,7 +3835,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-11T00:00:10.041260+00:00",
+  "mapUpdatedAt": "2026-12-11T00:30:13.613689+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
