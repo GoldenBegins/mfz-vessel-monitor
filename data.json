@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12 14:04:24",
+  "updatedAt": "2026-12-12 22:06:06",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 40,
-    "benghaziCalls": 29,
+    "misurataCalls": 41,
+    "benghaziCalls": 31,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 11,
-    "unestimatedCalls": 18,
-    "coverage": 37.9,
+    "estimatedCalls": 12,
+    "unestimatedCalls": 19,
+    "coverage": 38.7,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 9475,
-    "estimatedGeneralCargoTons": 19196,
+    "estimatedGeneralCargoTons": 21619,
     "historicalHighMediumCalls": 3,
-    "fallbackLowCalls": 5
+    "fallbackLowCalls": 6
   },
   "comparison": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 40,
-      "benghaziCalls": 29,
+      "misurataCalls": 41,
+      "benghaziCalls": 31,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 9475,
-      "estimatedGeneralCargoTons": 19196,
-      "coverage": 37.9
+      "estimatedGeneralCargoTons": 21619,
+      "coverage": 38.7
     }
   ],
   "estimates": [
-    {
-      "vessel": "BURHAN DIZMAN",
-      "imo": "9381809",
-      "type": "General Cargo",
-      "estimate": "6,177 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "QUEEN NM",
       "imo": "9234991",
@@ -291,6 +283,14 @@
       "imo": "9008146",
       "type": "General Cargo",
       "estimate": "5,019 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "BISHARA",
+      "imo": "8207410",
+      "type": "General Cargo",
+      "estimate": "2,423 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
     }
