@@ -3420,12 +3420,19 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-12T00:00:13.991659+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-12T00:30:13.640020+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "CINZIA A",
         "imo": "9226516",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "ATHENA",
+        "imo": "9187344",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3437,12 +3444,6 @@
         "imo": "9108843",
         "port": "Misurata",
         "decision": "ANCHORAGE"
-      },
-      {
-        "name": "ATHENA",
-        "imo": "9187344",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
       }
     ],
     "phaseSummary": {
@@ -3482,7 +3483,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-12T00:01:36.124431+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-12T00:00:13.991659+00:00",
+  "anchorageUpdatedAt": "2026-12-12T00:30:13.640020+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3877,7 +3878,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-12T00:00:13.991659+00:00",
+  "mapUpdatedAt": "2026-12-12T00:30:13.640020+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
