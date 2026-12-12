@@ -3484,9 +3484,16 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-12T18:00:13.723046+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-12T18:30:13.775162+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "TAI HUA WAN",
+        "imo": "9814387",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "PRINCESS AMNEH",
         "imo": "9340269",
@@ -3499,12 +3506,6 @@
       {
         "name": "KOSOVAK",
         "imo": "9211157",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "TAI HUA WAN",
-        "imo": "9814387",
         "port": "Misurata",
         "decision": "NEAR_PORT"
       }
@@ -3546,7 +3547,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-12T18:01:42.428216+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-12T18:00:13.723046+00:00",
+  "anchorageUpdatedAt": "2026-12-12T18:30:13.775162+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3979,7 +3980,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-12T18:00:13.723046+00:00",
+  "mapUpdatedAt": "2026-12-12T18:30:13.775162+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
