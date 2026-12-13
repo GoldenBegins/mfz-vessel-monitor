@@ -3456,7 +3456,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-13T20:30:13.853515+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-13T21:00:14.300977+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3477,7 +3477,7 @@
         "name": "DEPE",
         "imo": "9186405",
         "port": "Misurata",
-        "decision": "AWAY",
+        "decision": "AWAY_STALE",
         "winner": "SHIPNEXT"
       },
       {
@@ -3540,7 +3540,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-13T20:31:34.454198+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-13T20:30:13.853515+00:00",
+  "anchorageUpdatedAt": "2026-12-13T21:00:14.300977+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3958,7 +3958,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-13T20:30:13.853515+00:00",
+  "mapUpdatedAt": "2026-12-13T21:00:14.300977+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
