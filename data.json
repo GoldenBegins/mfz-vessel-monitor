@@ -3469,7 +3469,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-14T10:30:13.976707+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-14T10:40:16.187185+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3492,6 +3492,12 @@
         "name": "NAVIGATOR",
         "imo": "9370719",
         "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
+      {
+        "name": "SARDES",
+        "imo": "9374387",
+        "port": "Benghazi",
         "decision": "NEAR_PORT"
       }
     ],
@@ -3532,7 +3538,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-14T10:31:39.365688+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-14T10:30:13.976707+00:00",
+  "anchorageUpdatedAt": "2026-12-14T10:40:16.187185+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3976,7 +3982,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-14T10:30:13.976707+00:00",
+  "mapUpdatedAt": "2026-12-14T10:40:16.187185+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
