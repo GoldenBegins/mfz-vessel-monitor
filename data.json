@@ -3458,7 +3458,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-14T11:30:14.891707+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-14T12:00:13.055591+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3477,6 +3477,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "TARANTO",
+        "imo": "9133513",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "NAVIGATOR",
         "imo": "9370719",
@@ -3527,7 +3533,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-14T11:31:33.565241+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-14T11:30:14.891707+00:00",
+  "anchorageUpdatedAt": "2026-12-14T12:00:13.055591+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3960,7 +3966,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-14T11:30:14.891707+00:00",
+  "mapUpdatedAt": "2026-12-14T12:00:13.055591+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
