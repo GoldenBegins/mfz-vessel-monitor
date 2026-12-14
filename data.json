@@ -3469,7 +3469,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-14T09:00:12.845791+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-14T09:30:14.794807+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3487,7 +3487,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "NAVIGATOR",
+        "imo": "9370719",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3525,7 +3532,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-14T09:01:40.872550+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-14T09:00:12.845791+00:00",
+  "anchorageUpdatedAt": "2026-12-14T09:30:14.794807+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3969,7 +3976,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-14T09:00:12.845791+00:00",
+  "mapUpdatedAt": "2026-12-14T09:30:14.794807+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
