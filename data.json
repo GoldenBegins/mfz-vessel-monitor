@@ -3462,7 +3462,7 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-14T00:30:17.477829+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-14T01:00:15.036024+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3487,7 +3487,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "VANQUISH",
+        "imo": "1103677",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3525,7 +3532,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-14T00:31:37.947852+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-14T00:30:17.477829+00:00",
+  "anchorageUpdatedAt": "2026-12-14T01:00:15.036024+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3962,7 +3969,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-14T00:30:17.477829+00:00",
+  "mapUpdatedAt": "2026-12-14T01:00:15.036024+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
