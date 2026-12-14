@@ -3443,16 +3443,9 @@
         "source": "Anchorage Reconcile v3 (Shipnext timestamped departure)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-14T05:30:12.847615+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-14T06:00:15.986012+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
-      {
-        "name": "MIRA",
-        "imo": "9336244",
-        "port": "Misurata",
-        "decision": "AWAY_STALE",
-        "winner": "SHIPNEXT"
-      },
       {
         "name": "VANQUISH",
         "imo": "1103677",
@@ -3506,7 +3499,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-14T05:31:37.600680+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-14T05:30:12.847615+00:00",
+  "anchorageUpdatedAt": "2026-12-14T06:00:15.986012+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3924,7 +3917,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-14T05:30:12.847615+00:00",
+  "mapUpdatedAt": "2026-12-14T06:00:15.986012+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-11-07T12:34:30Z",
     "summary": {
