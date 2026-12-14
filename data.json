@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14 06:04:49",
+  "updatedAt": "2026-12-14 14:04:32",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 44,
+    "misurataCalls": 46,
     "benghaziCalls": 35,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
@@ -80,7 +80,7 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 44,
+      "misurataCalls": 46,
       "benghaziCalls": 35,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
