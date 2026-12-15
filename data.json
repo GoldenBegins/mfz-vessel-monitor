@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 22:04:31",
+  "updatedAt": "2026-12-15 06:03:08",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 47,
@@ -299,7 +299,7 @@
   "quality": [
     {
       "title": "High-priority data-quality checks",
-      "detail": "235 internal high-priority checks are recorded."
+      "detail": "12 internal high-priority checks are recorded."
     }
   ],
   "expectedArrivals": [
