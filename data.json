@@ -3600,20 +3600,13 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-16T18:00:16.991423+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "CINDY",
         "imo": "9004499",
         "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "KOSOVAK",
-        "imo": "9211157",
-        "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
       }
@@ -3624,6 +3617,12 @@
         "imo": "9365831",
         "port": "Benghazi",
         "decision": "NEAR_PORT"
+      },
+      {
+        "name": "KOSOVAK",
+        "imo": "9211157",
+        "port": "Benghazi",
+        "decision": "UNCONFIRMED"
       }
     ],
     "phaseSummary": {
@@ -3686,7 +3685,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-16T18:01:47.092959+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-16T18:00:16.991423+00:00",
+  "anchorageUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4153,7 +4152,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-16T18:00:16.991423+00:00",
+  "mapUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
