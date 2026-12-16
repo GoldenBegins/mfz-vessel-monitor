@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16 14:04:55",
+  "updatedAt": "2026-12-16 22:03:48",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 49,
-    "benghaziCalls": 35,
+    "misurataCalls": 51,
+    "benghaziCalls": 36,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,12 +11,12 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 13,
+    "estimatedCalls": 14,
     "unestimatedCalls": 22,
-    "coverage": 37.1,
+    "coverage": 38.9,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 10417,
+    "estimatedTEU": 11532,
     "estimatedGeneralCargoTons": 21619,
     "historicalHighMediumCalls": 4,
     "fallbackLowCalls": 6
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 49,
-      "benghaziCalls": 35,
+      "misurataCalls": 51,
+      "benghaziCalls": 36,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 10417,
+      "estimatedTEU": 11532,
       "estimatedGeneralCargoTons": 21619,
-      "coverage": 37.1
+      "coverage": 38.9
     }
   ],
   "estimates": [
-    {
-      "vessel": "CINDY",
-      "imo": "9004499",
-      "type": "General Cargo",
-      "estimate": "7,678 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "MEDKON LIA",
       "imo": "9139646",
@@ -292,6 +284,14 @@
       "type": "Container",
       "estimate": "942 TEU",
       "confidence": "High",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "LUCIEN G A",
+      "imo": "9242297",
+      "type": "Container ship",
+      "estimate": "1,115 TEU",
+      "confidence": "Low",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
