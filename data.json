@@ -3570,45 +3570,9 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-16T22:30:13.872418+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-16T22:40:10.649471+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "CINDY",
-        "imo": "9004499",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MEDKON NLS",
-        "imo": "9390812",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "RAPHAELA",
-        "imo": "9365831",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "DERNA",
-        "imo": "9176125",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "KOSOVAK",
-        "imo": "9211157",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
+    "potentialDepartures": [],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3670,7 +3634,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-16T22:31:34.923098+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-16T22:30:13.872418+00:00",
+  "anchorageUpdatedAt": "2026-12-16T22:40:10.649471+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4133,7 +4097,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-16T22:30:13.872418+00:00",
+  "mapUpdatedAt": "2026-12-16T22:40:10.649471+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
