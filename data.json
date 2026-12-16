@@ -3581,7 +3581,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-16T19:00:19.119260+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3590,22 +3590,23 @@
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
+      },
       {
         "name": "RAPHAELA",
         "imo": "9365831",
         "port": "Benghazi",
-        "decision": "NEAR_PORT"
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
       },
       {
         "name": "KOSOVAK",
         "imo": "9211157",
         "port": "Benghazi",
-        "decision": "UNCONFIRMED"
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
       }
     ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3666,7 +3667,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-16T18:31:46.751527+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
+  "anchorageUpdatedAt": "2026-12-16T19:00:19.119260+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4114,7 +4115,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-16T18:30:46.181245+00:00",
+  "mapUpdatedAt": "2026-12-16T19:00:19.119260+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
