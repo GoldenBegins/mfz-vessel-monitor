@@ -3534,7 +3534,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-17T18:00:13.312766+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-17T18:30:13.709970+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3557,6 +3557,13 @@
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
+      },
+      {
+        "name": "MONIF",
+        "imo": "9008146",
+        "port": "Benghazi",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
       }
     ],
     "portStateReview": [
@@ -3565,12 +3572,6 @@
         "imo": "1066013",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "MONIF",
-        "imo": "9008146",
-        "port": "Benghazi",
-        "decision": "NEAR_PORT"
       }
     ],
     "phaseSummary": {
@@ -3633,7 +3634,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-17T18:01:32.162073+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-17T18:00:13.312766+00:00",
+  "anchorageUpdatedAt": "2026-12-17T18:30:13.709970+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4096,7 +4097,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-17T18:00:13.312766+00:00",
+  "mapUpdatedAt": "2026-12-17T18:30:13.709970+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
