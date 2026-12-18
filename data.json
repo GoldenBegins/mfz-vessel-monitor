@@ -3487,31 +3487,9 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-18T00:00:10.763661+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-18T07:00:09.411986+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "MSC LEVANTE F",
-        "imo": "9330264",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "NIKOLAOS C",
-        "imo": "9339650",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "NOURAN ED",
-        "imo": "8356974",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
+    "potentialDepartures": [],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3573,7 +3551,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-18T00:01:39.621369+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-18T00:00:10.763661+00:00",
+  "anchorageUpdatedAt": "2026-12-18T07:00:09.411986+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4002,7 +3980,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-18T00:00:10.763661+00:00",
+  "mapUpdatedAt": "2026-12-18T07:00:09.411986+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
