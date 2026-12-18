@@ -3528,12 +3528,19 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-18T20:00:12.707967+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-18T20:30:13.024632+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "FORTUNATO",
         "imo": "9347736",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "MEDKON LIA",
+        "imo": "9139646",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3546,14 +3553,7 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [
-      {
-        "name": "MEDKON LIA",
-        "imo": "9139646",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3614,7 +3614,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-18T20:01:29.842534+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-18T20:00:12.707967+00:00",
+  "anchorageUpdatedAt": "2026-12-18T20:30:13.024632+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4032,7 +4032,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-18T20:00:12.707967+00:00",
+  "mapUpdatedAt": "2026-12-18T20:30:13.024632+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
