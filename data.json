@@ -3490,7 +3490,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-19T01:00:11.329515+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-19T01:30:11.178232+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3518,6 +3518,13 @@
         "name": "SEA CARYATIS",
         "imo": "9166625",
         "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "GOTHICA",
+        "imo": "7826867",
+        "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
       }
@@ -3583,7 +3590,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-19T01:01:27.138006+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-19T01:00:11.329515+00:00",
+  "anchorageUpdatedAt": "2026-12-19T01:30:11.178232+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3963,7 +3970,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-19T01:00:11.329515+00:00",
+  "mapUpdatedAt": "2026-12-19T01:30:11.178232+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
