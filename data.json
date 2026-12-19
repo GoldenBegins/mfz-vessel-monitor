@@ -3574,31 +3574,10 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-19T23:00:16.117828+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-19T23:30:11.271200+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "PACIFIC DALIAN",
-        "imo": "9339090",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
-      {
-        "name": "DEK",
-        "imo": "9555357",
-        "port": "Misurata",
-        "decision": "ANCHORAGE"
-      },
-      {
-        "name": "KARIM ALLAH",
-        "imo": "6519144",
-        "port": "Misurata",
-        "decision": "UNCONFIRMED"
-      }
-    ],
+    "potentialDepartures": [],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3659,7 +3638,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-19T23:01:31.553146+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-19T23:00:16.117828+00:00",
+  "anchorageUpdatedAt": "2026-12-19T23:30:11.271200+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4084,7 +4063,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-19T23:00:16.117828+00:00",
+  "mapUpdatedAt": "2026-12-19T23:30:11.271200+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
