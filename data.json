@@ -3571,9 +3571,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-19T20:00:12.009980+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-19T20:30:17.107685+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "PACIFIC DALIAN",
+        "imo": "9339090",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "BURHAN DIZMAN",
         "imo": "9381809",
@@ -3605,16 +3612,28 @@
     ],
     "portStateReview": [
       {
-        "name": "PACIFIC DALIAN",
-        "imo": "9339090",
+        "name": "DEK",
+        "imo": "9555357",
         "port": "Misurata",
-        "decision": "NEAR_PORT"
+        "decision": "ANCHORAGE"
+      },
+      {
+        "name": "KARIM ALLAH",
+        "imo": "6519144",
+        "port": "Misurata",
+        "decision": "UNCONFIRMED"
       },
       {
         "name": "YARA J",
         "imo": "9221803",
         "port": "Benghazi",
         "decision": "ANCHORAGE"
+      },
+      {
+        "name": "BELUGA",
+        "imo": "1054929",
+        "port": "Benghazi",
+        "decision": "UNCONFIRMED"
       }
     ],
     "phaseSummary": {
@@ -3677,7 +3696,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-19T20:01:29.322193+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-19T20:00:12.009980+00:00",
+  "anchorageUpdatedAt": "2026-12-19T20:30:17.107685+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4099,7 +4118,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-19T20:00:12.009980+00:00",
+  "mapUpdatedAt": "2026-12-19T20:30:17.107685+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
