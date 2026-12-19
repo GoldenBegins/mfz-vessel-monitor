@@ -3477,7 +3477,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-19T15:30:13.534022+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-19T16:00:16.186783+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3495,7 +3495,14 @@
         "winner": "SHIPNEXT"
       }
     ],
-    "portStateReview": [],
+    "portStateReview": [
+      {
+        "name": "BURHAN DIZMAN",
+        "imo": "9381809",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3556,7 +3563,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-19T15:31:42.574597+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-19T15:30:13.534022+00:00",
+  "anchorageUpdatedAt": "2026-12-19T16:00:16.186783+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3936,7 +3943,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-19T15:30:13.534022+00:00",
+  "mapUpdatedAt": "2026-12-19T16:00:16.186783+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
