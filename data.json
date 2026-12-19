@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19 06:04:28",
+  "updatedAt": "2026-12-19 14:04:34",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 58,
-    "benghaziCalls": 43,
+    "misurataCalls": 60,
+    "benghaziCalls": 45,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 16,
-    "unestimatedCalls": 27,
-    "coverage": 37.2,
+    "estimatedCalls": 17,
+    "unestimatedCalls": 28,
+    "coverage": 37.8,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 11532,
+    "estimatedTEU": 13460,
     "estimatedGeneralCargoTons": 30596,
-    "historicalHighMediumCalls": 4,
+    "historicalHighMediumCalls": 5,
     "fallbackLowCalls": 8
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 58,
-      "benghaziCalls": 43,
+      "misurataCalls": 60,
+      "benghaziCalls": 45,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 11532,
+      "estimatedTEU": 13460,
       "estimatedGeneralCargoTons": 30596,
-      "coverage": 37.2
+      "coverage": 37.8
     }
   ],
   "estimates": [
-    {
-      "vessel": "ALVAN",
-      "imo": "9165798",
-      "type": "General Cargo",
-      "estimate": "18,307 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "MV ANA N",
       "imo": "9416850",
@@ -285,6 +277,14 @@
       "estimate": "6,177 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "MEDKON ANKA",
+      "imo": "9366469",
+      "type": "Container",
+      "estimate": "1,928 TEU",
+      "confidence": "Medium",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     },
     {
       "vessel": "MV ANA N",
