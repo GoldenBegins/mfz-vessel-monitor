@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18 22:04:24",
+  "updatedAt": "2026-12-19 06:04:28",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 57,
-    "benghaziCalls": 41,
+    "misurataCalls": 58,
+    "benghaziCalls": 43,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 14,
+    "estimatedCalls": 16,
     "unestimatedCalls": 27,
-    "coverage": 34.1,
+    "coverage": 37.2,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 11532,
-    "estimatedGeneralCargoTons": 21619,
+    "estimatedGeneralCargoTons": 30596,
     "historicalHighMediumCalls": 4,
-    "fallbackLowCalls": 6
+    "fallbackLowCalls": 8
   },
   "comparison": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 57,
-      "benghaziCalls": 41,
+      "misurataCalls": 58,
+      "benghaziCalls": 43,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
@@ -89,27 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 11532,
-      "estimatedGeneralCargoTons": 21619,
-      "coverage": 34.1
+      "estimatedGeneralCargoTons": 30596,
+      "coverage": 37.2
     }
   ],
   "estimates": [
-    {
-      "vessel": "MEDKON LIA",
-      "imo": "9139646",
-      "type": "Container",
-      "estimate": "1,003 TEU",
-      "confidence": "Low",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
-    {
-      "vessel": "NIKOLAS",
-      "imo": "9203526",
-      "type": "Container",
-      "estimate": "2,869 TEU",
-      "confidence": "Low",
-      "method": "Fallback - TEU capacity × verified MFZ handling ratio [Live/Master call capacity]"
-    },
     {
       "vessel": "ALVAN",
       "imo": "9165798",
@@ -293,6 +277,22 @@
       "estimate": "1,115 TEU",
       "confidence": "Low",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "BURHAN DIZMAN",
+      "imo": "9381809",
+      "type": "General Cargo",
+      "estimate": "6,177 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "MV ANA N",
+      "imo": "9416850",
+      "type": "General Cargo",
+      "estimate": "2,800 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
     }
   ],
   "review": [],
