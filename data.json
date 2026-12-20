@@ -3585,7 +3585,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-20T22:30:11.584616+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-20T22:40:11.589408+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3622,13 +3622,6 @@
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MV ANA N",
-        "imo": "9416850",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
       }
     ],
     "portStateReview": [
@@ -3636,18 +3629,6 @@
         "name": "KARIM ALLAH",
         "imo": "6519144",
         "port": "Misurata",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "BELUGA",
-        "imo": "1054929",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "JULYANA 2",
-        "imo": "1066013",
-        "port": "Benghazi",
         "decision": "UNCONFIRMED"
       }
     ],
@@ -3711,7 +3692,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-20T22:31:38.321713+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-20T22:30:11.584616+00:00",
+  "anchorageUpdatedAt": "2026-12-20T22:40:11.589408+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4121,7 +4102,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-20T22:30:11.584616+00:00",
+  "mapUpdatedAt": "2026-12-20T22:40:11.589408+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
