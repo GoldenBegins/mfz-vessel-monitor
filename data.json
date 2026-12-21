@@ -3589,7 +3589,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-21T12:00:13.248104+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-21T12:30:13.141209+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
@@ -3604,12 +3604,6 @@
         "imo": "1054929",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "SIDRA AHLAM",
-        "imo": "9108233",
-        "port": "Benghazi",
-        "decision": "NEAR_PORT"
       }
     ],
     "phaseSummary": {
@@ -3672,7 +3666,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-21T12:01:39.407785+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-21T12:00:13.248104+00:00",
+  "anchorageUpdatedAt": "2026-12-21T12:30:13.141209+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4112,7 +4106,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-21T12:00:13.248104+00:00",
+  "mapUpdatedAt": "2026-12-21T12:30:13.141209+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
