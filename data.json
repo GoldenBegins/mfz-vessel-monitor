@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21 06:04:32",
+  "updatedAt": "2026-12-21 14:04:38",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 71,
-    "benghaziCalls": 49,
+    "benghaziCalls": 52,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -12,9 +12,9 @@
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
     "estimatedCalls": 18,
-    "unestimatedCalls": 31,
-    "coverage": 36.7,
-    "trustedVessels": 205,
+    "unestimatedCalls": 34,
+    "coverage": 34.6,
+    "trustedVessels": 204,
     "identityReview": 0,
     "estimatedTEU": 13460,
     "estimatedGeneralCargoTons": 34036,
@@ -60,9 +60,9 @@
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 24753,
+      "estimatedTEU": 23057,
       "estimatedGeneralCargoTons": 92952,
-      "coverage": 40.0
+      "coverage": 38.8
     },
     {
       "period": "2026-11",
@@ -81,7 +81,7 @@
     {
       "period": "2026-12",
       "misurataCalls": 71,
-      "benghaziCalls": 49,
+      "benghaziCalls": 52,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
@@ -90,7 +90,7 @@
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 13460,
       "estimatedGeneralCargoTons": 34036,
-      "coverage": 36.7
+      "coverage": 34.6
     }
   ],
   "estimates": [
@@ -299,7 +299,7 @@
   "quality": [
     {
       "title": "High-priority data-quality checks",
-      "detail": "235 internal high-priority checks are recorded."
+      "detail": "236 internal high-priority checks are recorded."
     }
   ],
   "expectedArrivals": [
