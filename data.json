@@ -3552,21 +3552,23 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-21T21:00:14.717761+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-21T21:30:16.090844+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [],
+    "potentialDepartures": [
+      {
+        "name": "JONATHAN P",
+        "imo": "9357872",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      }
+    ],
     "portStateReview": [
       {
         "name": "KARIM ALLAH",
         "imo": "6519144",
         "port": "Misurata",
         "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "JONATHAN P",
-        "imo": "9357872",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
       },
       {
         "name": "LADA 2005",
@@ -3579,6 +3581,12 @@
         "imo": "1054929",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
+      },
+      {
+        "name": "GULF SKY",
+        "imo": "8817409",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
       }
     ],
     "phaseSummary": {
@@ -3641,7 +3649,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-21T21:01:50.099624+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-21T21:00:14.717761+00:00",
+  "anchorageUpdatedAt": "2026-12-21T21:30:16.090844+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4096,7 +4104,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-21T21:00:14.717761+00:00",
+  "mapUpdatedAt": "2026-12-21T21:30:16.090844+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
