@@ -3496,78 +3496,10 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-22T22:30:12.376444+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-22T22:40:08.147757+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "PACIFIC FRIEDA",
-        "imo": "9274939",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "REMAH",
-        "imo": "9947720",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "LADA 2005",
-        "imo": "8997144",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "MALAK M",
-        "imo": "9216353",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "FIGARO",
-        "imo": "9240732",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "ATLANTIC GREEN",
-        "imo": "9354404",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
-      {
-        "name": "ANWAAR AFRIQYA",
-        "imo": "9275268",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "BELUGA",
-        "imo": "1054929",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "EMS SKY",
-        "imo": "9635030",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "EMS SUN",
-        "imo": "9635042",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      }
-    ],
+    "potentialDepartures": [],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3628,7 +3560,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-22T22:31:43.737512+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-22T22:30:12.376444+00:00",
+  "anchorageUpdatedAt": "2026-12-22T22:40:08.147757+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4076,7 +4008,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-22T22:30:12.376444+00:00",
+  "mapUpdatedAt": "2026-12-22T22:40:08.147757+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
