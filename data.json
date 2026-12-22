@@ -3562,37 +3562,10 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-22T02:00:10.786050+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-22T02:30:10.491895+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "JONATHAN P",
-        "imo": "9357872",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
-      {
-        "name": "KARIM ALLAH",
-        "imo": "6519144",
-        "port": "Misurata",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "LADA 2005",
-        "imo": "8997144",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "LUCIEN G A",
-        "imo": "9242297",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      }
-    ],
+    "potentialDepartures": [],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3653,7 +3626,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-22T02:01:40.484333+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-22T02:00:10.786050+00:00",
+  "anchorageUpdatedAt": "2026-12-22T02:30:10.491895+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4105,7 +4078,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-22T02:00:10.786050+00:00",
+  "mapUpdatedAt": "2026-12-22T02:30:10.491895+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
