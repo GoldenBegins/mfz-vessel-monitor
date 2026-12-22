@@ -3562,10 +3562,25 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-22T03:00:11.317708+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-22T03:30:09.854457+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [],
-    "portStateReview": [],
+    "potentialDepartures": [
+      {
+        "name": "PACIFIC FRIEDA",
+        "imo": "9274939",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      }
+    ],
+    "portStateReview": [
+      {
+        "name": "REMAH",
+        "imo": "9947720",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      }
+    ],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3626,7 +3641,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-22T03:01:46.696627+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-22T03:00:11.317708+00:00",
+  "anchorageUpdatedAt": "2026-12-22T03:30:09.854457+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4078,7 +4093,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-22T03:00:11.317708+00:00",
+  "mapUpdatedAt": "2026-12-22T03:30:09.854457+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
