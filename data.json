@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21 22:06:18",
+  "updatedAt": "2026-12-22 06:05:28",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 73,
-    "benghaziCalls": 52,
+    "misurataCalls": 77,
+    "benghaziCalls": 53,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,13 +11,13 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 18,
+    "estimatedCalls": 19,
     "unestimatedCalls": 34,
-    "coverage": 34.6,
+    "coverage": 35.8,
     "trustedVessels": 204,
     "identityReview": 0,
     "estimatedTEU": 13460,
-    "estimatedGeneralCargoTons": 34036,
+    "estimatedGeneralCargoTons": 36083,
     "historicalHighMediumCalls": 5,
     "fallbackLowCalls": 9
   },
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 73,
-      "benghaziCalls": 52,
+      "misurataCalls": 77,
+      "benghaziCalls": 53,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 13460,
-      "estimatedGeneralCargoTons": 34036,
-      "coverage": 34.6
+      "estimatedGeneralCargoTons": 36083,
+      "coverage": 35.8
     }
   ],
   "estimates": [
-    {
-      "vessel": "VENTO DI BORA",
-      "imo": "9950064",
-      "type": "Container",
-      "estimate": "2,211 TEU",
-      "confidence": "Low",
-      "method": "Fallback - TEU capacity × verified MFZ handling ratio [Live/Master call capacity]"
-    },
     {
       "vessel": "MEDKON ANKA",
       "imo": "9366469",
@@ -239,7 +231,7 @@
       "method": "Fallback - DWT × verified MFZ historical utilization"
     },
     {
-      "vessel": "BISHARA",
+      "vessel": "UNKNOWN",
       "imo": "8207410",
       "type": "General Cargo",
       "estimate": "2,423 t",
@@ -293,6 +285,14 @@
       "estimate": "3,440 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "ARTVIN",
+      "imo": "8917869",
+      "type": "GENERAL CARGO",
+      "estimate": "2,047 t",
+      "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median actual tons"
     }
   ],
   "review": [],
