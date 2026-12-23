@@ -3489,7 +3489,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-23T17:30:13.194539+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-23T18:00:12.537262+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3538,6 +3538,12 @@
         "imo": "1066013",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
+      },
+      {
+        "name": "STAR GATE",
+        "imo": "9400875",
+        "port": "Benghazi",
+        "decision": "ANCHORAGE"
       }
     ],
     "phaseSummary": {
@@ -3600,7 +3606,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-23T17:31:51.023212+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-23T17:30:13.194539+00:00",
+  "anchorageUpdatedAt": "2026-12-23T18:00:12.537262+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4093,7 +4099,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-23T17:30:13.194539+00:00",
+  "mapUpdatedAt": "2026-12-23T18:00:12.537262+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
