@@ -1,6 +1,6 @@
 {
   "version": "MONTHLY_PORT_INTELLIGENCE_V2",
-  "updatedAt": "2026-12-23T12:10:35Z",
+  "updatedAt": "2026-12-23T20:10:35Z",
   "definitions": {
     "typeResolutionCoverage": "Resolved vessel type calls / all port calls.",
     "cargoDwtCoverage": "Known DWT / classified cargo-relevant calls only.",
@@ -45,7 +45,7 @@
       "Calls with Anchorage": 37,
       "Data Confidence": "Medium",
       "Coverage Note": "3 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-08",
@@ -78,11 +78,11 @@
       "All Non-Excluded Calls with DWT": 70,
       "All Non-Excluded DWT Coverage %": 90.9,
       "Avg Port Stay Proxy Days": 7.86,
-      "Avg Anchorage Hours": 22.56,
+      "Avg Anchorage Hours": 22.87,
       "Calls with Anchorage": 88,
       "Data Confidence": "Medium",
       "Coverage Note": "5 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-09",
@@ -119,7 +119,7 @@
       "Calls with Anchorage": 82,
       "Data Confidence": "Low",
       "Coverage Note": "19 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-09",
@@ -152,11 +152,11 @@
       "All Non-Excluded Calls with DWT": 86,
       "All Non-Excluded DWT Coverage %": 83.5,
       "Avg Port Stay Proxy Days": 3.99,
-      "Avg Anchorage Hours": 61.58,
+      "Avg Anchorage Hours": 60.63,
       "Calls with Anchorage": 103,
       "Data Confidence": "Low",
       "Coverage Note": "22 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-10",
@@ -193,7 +193,7 @@
       "Calls with Anchorage": 82,
       "Data Confidence": "Low",
       "Coverage Note": "31 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-10",
@@ -226,11 +226,11 @@
       "All Non-Excluded Calls with DWT": 93,
       "All Non-Excluded DWT Coverage %": 80.9,
       "Avg Port Stay Proxy Days": 4.44,
-      "Avg Anchorage Hours": 51.18,
+      "Avg Anchorage Hours": 45.95,
       "Calls with Anchorage": 115,
       "Data Confidence": "Low",
       "Coverage Note": "53 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-11",
@@ -267,7 +267,7 @@
       "Calls with Anchorage": 97,
       "Data Confidence": "Low",
       "Coverage Note": "33 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-11",
@@ -300,27 +300,27 @@
       "All Non-Excluded Calls with DWT": 85,
       "All Non-Excluded DWT Coverage %": 78.7,
       "Avg Port Stay Proxy Days": 4.0,
-      "Avg Anchorage Hours": 45.43,
+      "Avg Anchorage Hours": 47.14,
       "Calls with Anchorage": 112,
       "Data Confidence": "Low",
       "Coverage Note": "49 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-12",
       "Port": "Benghazi",
-      "Port Calls": 59,
+      "Port Calls": 61,
       "Resolved-Type Calls": 25,
-      "Type Resolution Coverage %": 42.4,
+      "Type Resolution Coverage %": 41.0,
       "Cargo-Relevant Calls": 24,
       "Container Calls": 10,
       "General Cargo Calls": 9,
       "Dry Bulk Calls": 1,
       "Liquid Bulk Calls": 2,
       "Vehicle/Ro-Ro Calls": 2,
-      "Unknown Type Calls": 34,
+      "Unknown Type Calls": 36,
       "Excluded Calls": 1,
-      "Open Calls": 14,
+      "Open Calls": 16,
       "Closed Calls": 45,
       "Container TEU Capacity Proxy": 10794.0,
       "Container Calls with TEU": 9,
@@ -334,51 +334,51 @@
       "Total Known DWT per Classified Cargo Call": 247444.0,
       "Classified Cargo Calls with DWT": 24,
       "Cargo DWT Coverage %": 100.0,
-      "All Non-Excluded Calls with DWT": 45,
-      "All Non-Excluded DWT Coverage %": 77.6,
-      "Avg Port Stay Proxy Days": 3.88,
-      "Avg Anchorage Hours": 51.24,
-      "Calls with Anchorage": 59,
+      "All Non-Excluded Calls with DWT": 46,
+      "All Non-Excluded DWT Coverage %": 76.7,
+      "Avg Port Stay Proxy Days": 3.79,
+      "Avg Anchorage Hours": 51.22,
+      "Calls with Anchorage": 61,
       "Data Confidence": "Low",
-      "Coverage Note": "34 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Coverage Note": "36 unknown-type call(s) excluded from classified-cargo DWT denominator.",
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-12",
       "Port": "Misurata",
-      "Port Calls": 82,
-      "Resolved-Type Calls": 39,
+      "Port Calls": 84,
+      "Resolved-Type Calls": 40,
       "Type Resolution Coverage %": 47.6,
-      "Cargo-Relevant Calls": 39,
+      "Cargo-Relevant Calls": 40,
       "Container Calls": 23,
-      "General Cargo Calls": 7,
+      "General Cargo Calls": 8,
       "Dry Bulk Calls": 1,
       "Liquid Bulk Calls": 3,
       "Vehicle/Ro-Ro Calls": 5,
-      "Unknown Type Calls": 43,
+      "Unknown Type Calls": 44,
       "Excluded Calls": 0,
-      "Open Calls": 14,
+      "Open Calls": 16,
       "Closed Calls": 68,
       "Container TEU Capacity Proxy": 26115.0,
       "Container Calls with TEU": 17,
       "Container TEU Coverage %": 73.9,
-      "General Cargo Estimated Tons": 23048.46,
-      "General Cargo Low": 11133.78,
-      "General Cargo High": 34279.54,
-      "General Cargo Estimated Calls": 5,
+      "General Cargo Estimated Tons": 24294.4,
+      "General Cargo Low": 12379.72,
+      "General Cargo High": 35525.48,
+      "General Cargo Estimated Calls": 6,
       "General Cargo Medium/High Confidence Calls": 5,
-      "General Cargo Estimate Coverage %": 71.4,
-      "Total Known DWT per Classified Cargo Call": 606568.0,
-      "Classified Cargo Calls with DWT": 37,
-      "Cargo DWT Coverage %": 94.9,
-      "All Non-Excluded Calls with DWT": 66,
-      "All Non-Excluded DWT Coverage %": 80.5,
-      "Avg Port Stay Proxy Days": 3.54,
-      "Avg Anchorage Hours": 42.67,
-      "Calls with Anchorage": 75,
+      "General Cargo Estimate Coverage %": 75.0,
+      "Total Known DWT per Classified Cargo Call": 617312.0,
+      "Classified Cargo Calls with DWT": 38,
+      "Cargo DWT Coverage %": 95.0,
+      "All Non-Excluded Calls with DWT": 68,
+      "All Non-Excluded DWT Coverage %": 81.0,
+      "Avg Port Stay Proxy Days": 3.48,
+      "Avg Anchorage Hours": 45.36,
+      "Calls with Anchorage": 78,
       "Data Confidence": "Low",
-      "Coverage Note": "43 unknown-type call(s) excluded from classified-cargo DWT denominator.",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Coverage Note": "44 unknown-type call(s) excluded from classified-cargo DWT denominator.",
+      "Updated On": "2026-12-23T20:10:35Z"
     }
   ],
   "comparison": [
@@ -409,7 +409,7 @@
       "Benghazi Cargo Estimate Coverage %": 77.8,
       "Misurata Data Confidence": "Medium",
       "Benghazi Data Confidence": "Medium",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-09",
@@ -438,7 +438,7 @@
       "Benghazi Cargo Estimate Coverage %": 95.2,
       "Misurata Data Confidence": "Low",
       "Benghazi Data Confidence": "Low",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-10",
@@ -467,7 +467,7 @@
       "Benghazi Cargo Estimate Coverage %": 100.0,
       "Misurata Data Confidence": "Low",
       "Benghazi Data Confidence": "Low",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-11",
@@ -496,36 +496,36 @@
       "Benghazi Cargo Estimate Coverage %": 95.5,
       "Misurata Data Confidence": "Low",
       "Benghazi Data Confidence": "Low",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     },
     {
       "Month": "2026-12",
-      "Misurata Port Calls": 82,
-      "Benghazi Port Calls": 59,
+      "Misurata Port Calls": 84,
+      "Benghazi Port Calls": 61,
       "Port Call Lead": "Misurata",
       "Misurata Type Resolution %": 47.6,
-      "Benghazi Type Resolution %": 42.4,
+      "Benghazi Type Resolution %": 41.0,
       "Misurata Container Calls": 23,
       "Benghazi Container Calls": 10,
       "Misurata TEU Capacity Proxy": 26115.0,
       "Benghazi TEU Capacity Proxy": 10794.0,
-      "Misurata General Cargo Tons": 23048.46,
+      "Misurata General Cargo Tons": 24294.4,
       "Benghazi General Cargo Tons": 29850.35,
-      "Misurata General Cargo Low": 11133.78,
-      "Misurata General Cargo High": 34279.54,
+      "Misurata General Cargo Low": 12379.72,
+      "Misurata General Cargo High": 35525.48,
       "Benghazi General Cargo Low": 17003.68,
       "Benghazi General Cargo High": 41959.91,
-      "Misurata Cargo DWT Coverage %": 94.9,
+      "Misurata Cargo DWT Coverage %": 95.0,
       "Benghazi Cargo DWT Coverage %": 100.0,
-      "Misurata All Non-Excluded DWT Coverage %": 80.5,
-      "Benghazi All Non-Excluded DWT Coverage %": 77.6,
+      "Misurata All Non-Excluded DWT Coverage %": 81.0,
+      "Benghazi All Non-Excluded DWT Coverage %": 76.7,
       "Misurata TEU Coverage %": 73.9,
       "Benghazi TEU Coverage %": 90.0,
-      "Misurata Cargo Estimate Coverage %": 71.4,
+      "Misurata Cargo Estimate Coverage %": 75.0,
       "Benghazi Cargo Estimate Coverage %": 100.0,
       "Misurata Data Confidence": "Low",
       "Benghazi Data Confidence": "Low",
-      "Updated On": "2026-12-23T12:10:35Z"
+      "Updated On": "2026-12-23T20:10:35Z"
     }
   ]
 }
