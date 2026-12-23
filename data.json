@@ -3470,9 +3470,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-23T20:00:09.941641+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-23T20:30:13.153782+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "GUO XIN HAI",
+        "imo": "1112874",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "BURHAN DIZMAN",
         "imo": "9381809",
@@ -3496,12 +3503,6 @@
       }
     ],
     "portStateReview": [
-      {
-        "name": "GUO XIN HAI",
-        "imo": "1112874",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
       {
         "name": "EMS SKY",
         "imo": "9635030",
@@ -3587,7 +3588,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-23T20:01:51.834148+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-23T20:00:09.941641+00:00",
+  "anchorageUpdatedAt": "2026-12-23T20:30:13.153782+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4061,7 +4062,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-23T20:00:09.941641+00:00",
+  "mapUpdatedAt": "2026-12-23T20:30:13.153782+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
