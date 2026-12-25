@@ -3439,9 +3439,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-25T09:30:10.855728+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-25T10:00:10.707095+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "JOLLY ORO",
+        "imo": "9450313",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "MSC LEVANTE F",
         "imo": "9330264",
@@ -3451,12 +3458,6 @@
       }
     ],
     "portStateReview": [
-      {
-        "name": "JOLLY ORO",
-        "imo": "9450313",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
       {
         "name": "TRUE WISDOM",
         "imo": "9597408",
@@ -3536,7 +3537,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-25T09:31:44.902116+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-25T09:30:10.855728+00:00",
+  "anchorageUpdatedAt": "2026-12-25T10:00:10.707095+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3901,7 +3902,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-25T09:30:10.855728+00:00",
+  "mapUpdatedAt": "2026-12-25T10:00:10.707095+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
