@@ -3445,7 +3445,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-25T08:30:12.033670+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-25T09:00:09.748578+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3457,6 +3457,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "JOLLY ORO",
+        "imo": "9450313",
+        "port": "Misurata",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "TRUE WISDOM",
         "imo": "9597408",
@@ -3536,7 +3542,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-25T08:31:43.634569+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-25T08:30:12.033670+00:00",
+  "anchorageUpdatedAt": "2026-12-25T09:00:09.748578+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3920,7 +3926,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-25T08:30:12.033670+00:00",
+  "mapUpdatedAt": "2026-12-25T09:00:09.748578+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
