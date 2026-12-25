@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25 06:04:15",
+  "updatedAt": "2026-12-25 14:05:31",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 89,
-    "benghaziCalls": 60,
+    "misurataCalls": 90,
+    "benghaziCalls": 61,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 1,
     "excludedCalls": 1,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 21,
+    "estimatedCalls": 22,
     "unestimatedCalls": 39,
-    "coverage": 35.0,
+    "coverage": 36.1,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 15671,
+    "estimatedTEU": 17050,
     "estimatedGeneralCargoTons": 42110,
-    "historicalHighMediumCalls": 5,
+    "historicalHighMediumCalls": 6,
     "fallbackLowCalls": 10
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 89,
-      "benghaziCalls": 60,
+      "misurataCalls": 90,
+      "benghaziCalls": 61,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 1,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 15671,
+      "estimatedTEU": 17050,
       "estimatedGeneralCargoTons": 42110,
-      "coverage": 35.0
+      "coverage": 36.1
     }
   ],
   "estimates": [
-    {
-      "vessel": "KOSOVAK",
-      "imo": "9211157",
-      "type": "Container",
-      "estimate": "942 TEU",
-      "confidence": "High",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "KUBROSLI_Y",
       "imo": "8000836",
@@ -293,6 +285,14 @@
       "estimate": "2,211 TEU",
       "confidence": "Low",
       "method": "Fallback - TEU capacity × verified MFZ handling ratio [Live/Master call capacity]"
+    },
+    {
+      "vessel": "PARPALI",
+      "imo": "9134701",
+      "type": "Container",
+      "estimate": "1,379 TEU",
+      "confidence": "High",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
