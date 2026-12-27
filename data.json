@@ -3460,17 +3460,18 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-27T03:30:10.593334+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-27T04:00:12.467498+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [],
-    "portStateReview": [
+    "potentialDepartures": [
       {
         "name": "ROSA DEI VENTI",
         "imo": "9706592",
         "port": "Misurata",
-        "decision": "NEAR_PORT"
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
       }
     ],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3531,7 +3532,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-27T03:31:54.520971+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-27T03:30:10.593334+00:00",
+  "anchorageUpdatedAt": "2026-12-27T04:00:12.467498+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3956,7 +3957,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-27T03:30:10.593334+00:00",
+  "mapUpdatedAt": "2026-12-27T04:00:12.467498+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
