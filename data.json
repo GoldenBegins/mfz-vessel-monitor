@@ -3457,9 +3457,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-27T14:00:12.702809+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-27T14:30:13.601055+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "FIGARO",
+        "imo": "9240732",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "ROSA DEI VENTI",
         "imo": "9706592",
@@ -3484,8 +3491,8 @@
     ],
     "portStateReview": [
       {
-        "name": "FIGARO",
-        "imo": "9240732",
+        "name": "SEA LINE",
+        "imo": "9558048",
         "port": "Misurata",
         "decision": "NEAR_PORT"
       },
@@ -3562,7 +3569,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-27T14:01:47.664523+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-27T14:00:12.702809+00:00",
+  "anchorageUpdatedAt": "2026-12-27T14:30:13.601055+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4010,7 +4017,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-27T14:00:12.702809+00:00",
+  "mapUpdatedAt": "2026-12-27T14:30:13.601055+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
