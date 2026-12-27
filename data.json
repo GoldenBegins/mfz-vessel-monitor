@@ -3433,7 +3433,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-27T15:30:10.451729+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-27T16:00:12.882010+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3451,8 +3451,22 @@
         "winner": "SHIPNEXT"
       },
       {
+        "name": "SEA LINE",
+        "imo": "9558048",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
         "name": "IVER BLESSING",
         "imo": "9588287",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "MEDKON LIA",
+        "imo": "9139646",
         "port": "Misurata",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
@@ -3467,8 +3481,8 @@
     ],
     "portStateReview": [
       {
-        "name": "SEA LINE",
-        "imo": "9558048",
+        "name": "PAOLO",
+        "imo": "9389681",
         "port": "Misurata",
         "decision": "NEAR_PORT"
       },
@@ -3545,7 +3559,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-27T15:31:47.593906+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-27T15:30:10.451729+00:00",
+  "anchorageUpdatedAt": "2026-12-27T16:00:12.882010+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3982,7 +3996,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-27T15:30:10.451729+00:00",
+  "mapUpdatedAt": "2026-12-27T16:00:12.882010+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
