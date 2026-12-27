@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27 14:05:37",
+  "updatedAt": "2026-12-27 22:05:44",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 99,
-    "benghaziCalls": 62,
+    "benghaziCalls": 63,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 1,
     "excludedCalls": 1,
@@ -12,8 +12,8 @@
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
     "estimatedCalls": 22,
-    "unestimatedCalls": 40,
-    "coverage": 35.5,
+    "unestimatedCalls": 41,
+    "coverage": 34.9,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 17050,
@@ -81,7 +81,7 @@
     {
       "period": "2026-12",
       "misurataCalls": 99,
-      "benghaziCalls": 62,
+      "benghaziCalls": 63,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 1,
       "misurataActualTEU": 0,
@@ -90,7 +90,7 @@
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 17050,
       "estimatedGeneralCargoTons": 42110,
-      "coverage": 35.5
+      "coverage": 34.9
     }
   ],
   "estimates": [
