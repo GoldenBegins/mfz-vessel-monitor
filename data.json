@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28 14:04:37",
+  "updatedAt": "2026-12-28 22:04:33",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 100,
-    "benghaziCalls": 63,
+    "benghaziCalls": 64,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 1,
     "excludedCalls": 1,
@@ -11,12 +11,12 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 22,
+    "estimatedCalls": 23,
     "unestimatedCalls": 41,
-    "coverage": 34.9,
+    "coverage": 35.9,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 17050,
+    "estimatedTEU": 18053,
     "estimatedGeneralCargoTons": 42110,
     "historicalHighMediumCalls": 6,
     "fallbackLowCalls": 10
@@ -81,27 +81,19 @@
     {
       "period": "2026-12",
       "misurataCalls": 100,
-      "benghaziCalls": 63,
+      "benghaziCalls": 64,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 1,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 17050,
+      "estimatedTEU": 18053,
       "estimatedGeneralCargoTons": 42110,
-      "coverage": 34.9
+      "coverage": 35.9
     }
   ],
   "estimates": [
-    {
-      "vessel": "KUBROSLI_Y",
-      "imo": "8000836",
-      "type": "General Cargo",
-      "estimate": "9,883 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "MONIF",
       "imo": "9008146",
@@ -292,6 +284,14 @@
       "type": "Container",
       "estimate": "1,379 TEU",
       "confidence": "High",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "MEDKON LIA",
+      "imo": "9139646",
+      "type": "Container",
+      "estimate": "1,003 TEU",
+      "confidence": "Low",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
