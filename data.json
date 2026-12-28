@@ -3310,9 +3310,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-28T15:30:11.813987+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-28T16:00:10.978585+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
+      {
+        "name": "MERAIO",
+        "imo": "9502817",
+        "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
       {
         "name": "VIKING ORCA",
         "imo": "9555254",
@@ -3343,12 +3350,6 @@
       }
     ],
     "portStateReview": [
-      {
-        "name": "MERAIO",
-        "imo": "9502817",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
       {
         "name": "KORMORAN",
         "imo": "9100061",
@@ -3434,7 +3435,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-28T15:31:51.756291+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-28T15:30:11.813987+00:00",
+  "anchorageUpdatedAt": "2026-12-28T16:00:10.978585+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3758,7 +3759,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-28T15:30:11.813987+00:00",
+  "mapUpdatedAt": "2026-12-28T16:00:10.978585+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
