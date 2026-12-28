@@ -3420,7 +3420,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-28T08:00:08.128256+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-28T08:30:17.786486+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
@@ -3435,6 +3435,12 @@
         "imo": "9635042",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
+      },
+      {
+        "name": "LUTUF",
+        "imo": "9109134",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
       }
     ],
     "phaseSummary": {
@@ -3497,7 +3503,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-28T08:01:50.517454+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-28T08:00:08.128256+00:00",
+  "anchorageUpdatedAt": "2026-12-28T08:30:17.786486+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3892,7 +3898,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-28T08:00:08.128256+00:00",
+  "mapUpdatedAt": "2026-12-28T08:30:17.786486+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
