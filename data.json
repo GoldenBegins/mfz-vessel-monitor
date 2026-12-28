@@ -3394,10 +3394,16 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-28T09:00:09.630398+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-28T09:30:10.483099+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
+      {
+        "name": "KORMORAN",
+        "imo": "9100061",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "EMS SKY",
         "imo": "9635030",
@@ -3415,6 +3421,12 @@
         "imo": "9109134",
         "port": "Benghazi",
         "decision": "NEAR_PORT"
+      },
+      {
+        "name": "DERNA",
+        "imo": "9176125",
+        "port": "Benghazi",
+        "decision": "ANCHORAGE"
       }
     ],
     "phaseSummary": {
@@ -3477,7 +3489,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-28T09:01:07.449252+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-28T09:00:09.630398+00:00",
+  "anchorageUpdatedAt": "2026-12-28T09:30:10.483099+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3872,7 +3884,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-28T09:00:09.630398+00:00",
+  "mapUpdatedAt": "2026-12-28T09:30:10.483099+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
