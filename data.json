@@ -3418,7 +3418,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-28T10:00:13.286184+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-28T10:30:13.813125+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
@@ -3426,7 +3426,13 @@
         "name": "KORMORAN",
         "imo": "9100061",
         "port": "Benghazi",
-        "decision": "ANCHORAGE"
+        "decision": "NEAR_PORT"
+      },
+      {
+        "name": "PARPALI",
+        "imo": "9134701",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
       },
       {
         "name": "EMS SKY",
@@ -3513,7 +3519,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-28T10:01:46.808660+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-28T10:00:13.286184+00:00",
+  "anchorageUpdatedAt": "2026-12-28T10:30:13.813125+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3893,7 +3899,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-28T10:00:13.286184+00:00",
+  "mapUpdatedAt": "2026-12-28T10:30:13.813125+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
