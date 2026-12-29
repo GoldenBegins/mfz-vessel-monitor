@@ -3442,7 +3442,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-29T21:00:11.302538+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-29T21:30:12.457890+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3468,6 +3468,12 @@
       }
     ],
     "portStateReview": [
+      {
+        "name": "LINDA CEM",
+        "imo": "7207530",
+        "port": "Benghazi",
+        "decision": "NEAR_PORT"
+      },
       {
         "name": "EMS SKY",
         "imo": "9635030",
@@ -3547,7 +3553,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-29T21:03:01.069075+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-29T21:00:11.302538+00:00",
+  "anchorageUpdatedAt": "2026-12-29T21:30:12.457890+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3912,7 +3918,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-29T21:00:11.302538+00:00",
+  "mapUpdatedAt": "2026-12-29T21:30:12.457890+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
