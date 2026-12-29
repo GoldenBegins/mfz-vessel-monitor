@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29 14:04:35",
+  "updatedAt": "2026-12-29 22:06:55",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 104,
-    "benghaziCalls": 68,
+    "misurataCalls": 105,
+    "benghaziCalls": 69,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 2,
     "excludedCalls": 2,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 24,
+    "estimatedCalls": 25,
     "unestimatedCalls": 44,
-    "coverage": 35.3,
+    "coverage": 36.2,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 19393,
-    "estimatedGeneralCargoTons": 42110,
+    "estimatedGeneralCargoTons": 46808,
     "historicalHighMediumCalls": 7,
-    "fallbackLowCalls": 10
+    "fallbackLowCalls": 11
   },
   "comparison": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 104,
-      "benghaziCalls": 68,
+      "misurataCalls": 105,
+      "benghaziCalls": 69,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 2,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 19393,
-      "estimatedGeneralCargoTons": 42110,
-      "coverage": 35.3
+      "estimatedGeneralCargoTons": 46808,
+      "coverage": 36.2
     }
   ],
   "estimates": [
-    {
-      "vessel": "OCEAN LEGEND A",
-      "imo": "9083225",
-      "type": "General Cargo",
-      "estimate": "4,326 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "PACIFIC DALIAN",
       "imo": "9339090",
@@ -285,6 +277,14 @@
       "estimate": "1,003 TEU",
       "confidence": "Low",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "JELENA",
+      "imo": "9519042",
+      "type": "General Cargo",
+      "estimate": "4,698 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
     },
     {
       "vessel": "QUEEN NM",
