@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-29 06:04:17",
+  "updatedAt": "2026-12-29 14:04:35",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 103,
-    "benghaziCalls": 67,
+    "misurataCalls": 104,
+    "benghaziCalls": 68,
     "misurataExcludedCalls": 0,
-    "benghaziExcludedCalls": 1,
-    "excludedCalls": 1,
+    "benghaziExcludedCalls": 2,
+    "excludedCalls": 2,
     "misurataActualTEU": 0,
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 23,
+    "estimatedCalls": 24,
     "unestimatedCalls": 44,
-    "coverage": 34.3,
+    "coverage": 35.3,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 18053,
+    "estimatedTEU": 19393,
     "estimatedGeneralCargoTons": 42110,
-    "historicalHighMediumCalls": 6,
+    "historicalHighMediumCalls": 7,
     "fallbackLowCalls": 10
   },
   "comparison": [
@@ -80,28 +80,20 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 103,
-      "benghaziCalls": 67,
+      "misurataCalls": 104,
+      "benghaziCalls": 68,
       "misurataExcludedCalls": 0,
-      "benghaziExcludedCalls": 1,
+      "benghaziExcludedCalls": 2,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 18053,
+      "estimatedTEU": 19393,
       "estimatedGeneralCargoTons": 42110,
-      "coverage": 34.3
+      "coverage": 35.3
     }
   ],
   "estimates": [
-    {
-      "vessel": "MONIF",
-      "imo": "9008146",
-      "type": "General Cargo",
-      "estimate": "5,171 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "OCEAN LEGEND A",
       "imo": "9083225",
@@ -292,6 +284,14 @@
       "type": "Container",
       "estimate": "1,003 TEU",
       "confidence": "Low",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "QUEEN NM",
+      "imo": "9234991",
+      "type": "Container",
+      "estimate": "1,340 TEU",
+      "confidence": "High",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
