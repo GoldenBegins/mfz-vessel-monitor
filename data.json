@@ -3416,24 +3416,9 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-29T23:00:13.090248+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-29T23:30:13.346179+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "KRITI CORAL",
-        "imo": "9417220",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "LIBERTAS H",
-        "imo": "9388388",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
+    "potentialDepartures": [],
     "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
@@ -3495,7 +3480,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-29T23:02:04.828147+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-29T23:00:13.090248+00:00",
+  "anchorageUpdatedAt": "2026-12-29T23:30:13.346179+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3834,7 +3819,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-29T23:00:13.090248+00:00",
+  "mapUpdatedAt": "2026-12-29T23:30:13.346179+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
