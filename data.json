@@ -3426,7 +3426,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-30T20:30:11.438675+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-30T21:00:13.129289+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
@@ -3449,15 +3449,16 @@
         "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
+      },
       {
         "name": "JELENA",
         "imo": "9519042",
         "port": "Benghazi",
-        "decision": "NEAR_PORT"
-      },
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      }
+    ],
+    "portStateReview": [
       {
         "name": "EMS SKY",
         "imo": "9635030",
@@ -3531,7 +3532,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-30T20:31:49.560314+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-30T20:30:11.438675+00:00",
+  "anchorageUpdatedAt": "2026-12-30T21:00:13.129289+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3945,7 +3946,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-30T20:30:11.438675+00:00",
+  "mapUpdatedAt": "2026-12-30T21:00:13.129289+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
