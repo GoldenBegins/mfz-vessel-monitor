@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30 14:04:16",
+  "updatedAt": "2026-12-30 22:05:38",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 107,
-    "benghaziCalls": 72,
+    "benghaziCalls": 73,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 2,
     "excludedCalls": 2,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 25,
+    "estimatedCalls": 26,
     "unestimatedCalls": 47,
-    "coverage": 34.7,
+    "coverage": 35.6,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 19393,
-    "estimatedGeneralCargoTons": 46808,
+    "estimatedGeneralCargoTons": 56781,
     "historicalHighMediumCalls": 7,
-    "fallbackLowCalls": 11
+    "fallbackLowCalls": 12
   },
   "comparison": [
     {
@@ -81,7 +81,7 @@
     {
       "period": "2026-12",
       "misurataCalls": 107,
-      "benghaziCalls": 72,
+      "benghaziCalls": 73,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 2,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 19393,
-      "estimatedGeneralCargoTons": 46808,
-      "coverage": 34.7
+      "estimatedGeneralCargoTons": 56781,
+      "coverage": 35.6
     }
   ],
   "estimates": [
-    {
-      "vessel": "PACIFIC DALIAN",
-      "imo": "9339090",
-      "type": "Container",
-      "estimate": "1,062 TEU",
-      "confidence": "High",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "ANKA DREAM",
       "imo": "9195470",
@@ -293,6 +285,14 @@
       "estimate": "1,340 TEU",
       "confidence": "High",
       "method": "Same IMO - trusted MFZ historical median handled TEU"
+    },
+    {
+      "vessel": "ALEXANDRA A",
+      "imo": "9356684",
+      "type": "General Cargo",
+      "estimate": "9,973 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
     }
   ],
   "review": [],
