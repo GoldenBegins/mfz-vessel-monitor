@@ -3441,64 +3441,10 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-30T22:30:13.093707+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-30T22:40:11.961799+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
-    "potentialDepartures": [
-      {
-        "name": "MERNA 1",
-        "imo": "8716954",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "GOTHICA",
-        "imo": "7826867",
-        "port": "Misurata",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "STAR GATE",
-        "imo": "9400875",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      },
-      {
-        "name": "JELENA",
-        "imo": "9519042",
-        "port": "Benghazi",
-        "decision": "AWAY",
-        "winner": "SHIPNEXT"
-      }
-    ],
-    "portStateReview": [
-      {
-        "name": "OPTIMA",
-        "imo": "9528691",
-        "port": "Misurata",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "SEA CUMULUS",
-        "imo": "9724532",
-        "port": "Benghazi",
-        "decision": "NEAR_PORT"
-      },
-      {
-        "name": "EMS SKY",
-        "imo": "9635030",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "EMS SUN",
-        "imo": "9635042",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      }
-    ],
+    "potentialDepartures": [],
+    "portStateReview": [],
     "phaseSummary": {
       "prePort": 0,
       "postPort": 7,
@@ -3559,7 +3505,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-30T22:32:14.897025+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-30T22:30:13.093707+00:00",
+  "anchorageUpdatedAt": "2026-12-30T22:40:11.961799+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3988,7 +3934,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-30T22:30:13.093707+00:00",
+  "mapUpdatedAt": "2026-12-30T22:40:11.961799+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
