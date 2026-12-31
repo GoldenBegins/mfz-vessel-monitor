@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31 06:04:20",
+  "updatedAt": "2026-12-31 14:04:13",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
-    "misurataCalls": 108,
-    "benghaziCalls": 75,
+    "misurataCalls": 110,
+    "benghaziCalls": 76,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 2,
     "excludedCalls": 2,
@@ -11,15 +11,15 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 26,
+    "estimatedCalls": 27,
     "unestimatedCalls": 49,
-    "coverage": 34.7,
+    "coverage": 35.5,
     "trustedVessels": 205,
     "identityReview": 0,
     "estimatedTEU": 19393,
-    "estimatedGeneralCargoTons": 56781,
+    "estimatedGeneralCargoTons": 63965,
     "historicalHighMediumCalls": 7,
-    "fallbackLowCalls": 12
+    "fallbackLowCalls": 13
   },
   "comparison": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "period": "2026-12",
-      "misurataCalls": 108,
-      "benghaziCalls": 75,
+      "misurataCalls": 110,
+      "benghaziCalls": 76,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 2,
       "misurataActualTEU": 0,
@@ -89,19 +89,11 @@
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
       "estimatedTEU": 19393,
-      "estimatedGeneralCargoTons": 56781,
-      "coverage": 34.7
+      "estimatedGeneralCargoTons": 63965,
+      "coverage": 35.5
     }
   ],
   "estimates": [
-    {
-      "vessel": "ANKA DREAM",
-      "imo": "9195470",
-      "type": "General Cargo",
-      "estimate": "3,544 t",
-      "confidence": "Low",
-      "method": "Fallback - DWT × verified MFZ historical utilization"
-    },
     {
       "vessel": "PARPALI",
       "imo": "9134701",
@@ -291,6 +283,14 @@
       "imo": "9356684",
       "type": "General Cargo",
       "estimate": "9,973 t",
+      "confidence": "Low",
+      "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "LIBERTAS H",
+      "imo": "9388388",
+      "type": "General Cargo",
+      "estimate": "7,184 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
     }
