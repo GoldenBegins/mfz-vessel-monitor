@@ -3469,13 +3469,20 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2026-12-31T09:00:11.824183+00:00",
+    "lightPortSyncUpdatedAt": "2026-12-31T09:30:10.614537+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [
       {
         "name": "LIDER TRABZON",
         "imo": "9006112",
         "port": "Misurata",
+        "decision": "AWAY",
+        "winner": "SHIPNEXT"
+      },
+      {
+        "name": "GUO ZHI HAI",
+        "imo": "1112824",
+        "port": "Benghazi",
         "decision": "AWAY",
         "winner": "SHIPNEXT"
       }
@@ -3554,7 +3561,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2026-12-31T09:01:52.819212+00:00"
   },
-  "anchorageUpdatedAt": "2026-12-31T09:00:11.824183+00:00",
+  "anchorageUpdatedAt": "2026-12-31T09:30:10.614537+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3972,7 +3979,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2026-12-31T09:00:11.824183+00:00",
+  "mapUpdatedAt": "2026-12-31T09:30:10.614537+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
