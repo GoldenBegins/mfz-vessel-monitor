@@ -3456,7 +3456,7 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2027-01-01T22:30:14.821188+00:00",
+    "lightPortSyncUpdatedAt": "2027-01-01T22:40:23.676498+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
@@ -3509,68 +3509,14 @@
         "decision": "UNCONFIRMED"
       },
       {
-        "name": "VANQUISH",
-        "imo": "1103677",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "ALEXANDRA A",
-        "imo": "9356684",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "BISHARA",
-        "imo": "8207410",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "LADY BERNA",
-        "imo": "9214733",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "RIGHT COURSE",
-        "imo": "9473688",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "SAN LUKA",
-        "imo": "9502829",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
         "name": "SIDRA AHLAM",
         "imo": "9108233",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
       },
       {
-        "name": "TRUE HARMONY",
-        "imo": "9470789",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "KURTULUS",
-        "imo": "9628013",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "EMS SKY",
-        "imo": "9635030",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "EMS SUN",
-        "imo": "9635042",
+        "name": "VANQUISH",
+        "imo": "1103677",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
       }
@@ -3635,7 +3581,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2027-01-01T22:33:12.832755+00:00"
   },
-  "anchorageUpdatedAt": "2027-01-01T22:30:14.821188+00:00",
+  "anchorageUpdatedAt": "2027-01-01T22:40:23.676498+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -4000,7 +3946,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2027-01-01T22:30:14.821188+00:00",
+  "mapUpdatedAt": "2027-01-01T22:40:23.676498+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
