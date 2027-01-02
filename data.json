@@ -3404,61 +3404,13 @@
         "source": "Anchorage Reconcile v3 (Entered Port by IMO)"
       }
     ],
-    "lightPortSyncUpdatedAt": "2027-01-02T11:30:09.080639+00:00",
+    "lightPortSyncUpdatedAt": "2027-01-02T12:00:09.274038+00:00",
     "lightPortSyncSource": "Shipnext + Flexport verifier",
     "potentialDepartures": [],
     "portStateReview": [
       {
-        "name": "HISTRIA ELARA",
-        "imo": "9800831",
-        "port": "Misurata",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "CORELIT",
-        "imo": "9573799",
-        "port": "Misurata",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "SIDRA AHLAM",
-        "imo": "9108233",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "VANQUISH",
-        "imo": "1103677",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "TRUE HARMONY",
-        "imo": "9470789",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "KURTULUS",
-        "imo": "9628013",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "ALEXANDRA A",
-        "imo": "9356684",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
         "name": "EMS SKY",
         "imo": "9635030",
-        "port": "Benghazi",
-        "decision": "UNCONFIRMED"
-      },
-      {
-        "name": "LADY BERNA",
-        "imo": "9214733",
         "port": "Benghazi",
         "decision": "UNCONFIRMED"
       },
@@ -3529,7 +3481,7 @@
     "liveStateResolverVersion": "AUTHORITATIVE_LIVE_STATE_V1",
     "liveStateResolverUpdatedAt": "2027-01-02T11:30:42.353301+00:00"
   },
-  "anchorageUpdatedAt": "2027-01-02T11:30:09.080639+00:00",
+  "anchorageUpdatedAt": "2027-01-02T12:00:09.274038+00:00",
   "currentInPort": {
     "Misurata": [
       {
@@ -3894,7 +3846,7 @@
       }
     ]
   },
-  "mapUpdatedAt": "2027-01-02T11:30:09.080639+00:00",
+  "mapUpdatedAt": "2027-01-02T12:00:09.274038+00:00",
   "interPortVoyages": {
     "updatedAt": "2026-12-14T16:03:42Z",
     "summary": {
