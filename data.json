@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02 06:04:29",
+  "updatedAt": "2027-01-02 14:04:32",
   "source": "palette.ly / monitor_v2.py",
   "summary": {
     "misurataCalls": 2,
-    "benghaziCalls": 0,
+    "benghaziCalls": 2,
     "misurataExcludedCalls": 0,
     "benghaziExcludedCalls": 0,
     "excludedCalls": 0,
@@ -11,14 +11,14 @@
     "misurataActualGeneralCargoTons": 0,
     "misurataTEUStatus": "Not available",
     "misurataGeneralCargoStatus": "Not available",
-    "estimatedCalls": 0,
-    "unestimatedCalls": 0,
-    "coverage": 0.0,
+    "estimatedCalls": 1,
+    "unestimatedCalls": 1,
+    "coverage": 50.0,
     "trustedVessels": 205,
     "identityReview": 0,
-    "estimatedTEU": 122375,
+    "estimatedTEU": 1928,
     "estimatedGeneralCargoTons": 466887,
-    "historicalHighMediumCalls": 0,
+    "historicalHighMediumCalls": 1,
     "fallbackLowCalls": 0
   },
   "comparison": [
@@ -95,27 +95,19 @@
     {
       "period": "2027-01",
       "misurataCalls": 2,
-      "benghaziCalls": 0,
+      "benghaziCalls": 2,
       "misurataExcludedCalls": 0,
       "benghaziExcludedCalls": 0,
       "misurataActualTEU": 0,
       "misurataActualGeneralCargoTons": 0,
       "misurataTEUStatus": "Not available",
       "misurataGeneralCargoStatus": "Not available",
-      "estimatedTEU": 122375,
+      "estimatedTEU": 1928,
       "estimatedGeneralCargoTons": 466887,
-      "coverage": 0.0
+      "coverage": 50.0
     }
   ],
   "estimates": [
-    {
-      "vessel": "PARPALI",
-      "imo": "9134701",
-      "type": "Container",
-      "estimate": "1,379 TEU",
-      "confidence": "High",
-      "method": "Same IMO - trusted MFZ historical median handled TEU"
-    },
     {
       "vessel": "LUCIEN G A",
       "imo": "9242297",
@@ -307,6 +299,14 @@
       "estimate": "7,184 t",
       "confidence": "Low",
       "method": "Fallback - DWT × verified MFZ historical utilization"
+    },
+    {
+      "vessel": "MEDKON ANKA",
+      "imo": "9366469",
+      "type": "Container",
+      "estimate": "1,928 TEU",
+      "confidence": "Medium",
+      "method": "Same IMO - trusted MFZ historical median handled TEU"
     }
   ],
   "review": [],
